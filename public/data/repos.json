@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generatedAt": "2026-12-06T19:13:56.575Z",
+  "generatedAt": "2026-12-07T04:13:36.029Z",
   "repoCount": 180,
-  "totalStars": 18655748,
+  "totalStars": 18641366,
   "topics": [
    "vibe-coding",
    "vibecoding",
@@ -13,23 +13,23 @@
   "tagStats": [
    {
     "topic": "claude-code",
-    "count": 36
+    "count": 35
    },
    {
     "topic": "ai",
-    "count": 28
+    "count": 27
    },
    {
     "topic": "ai-agents",
-    "count": 26
+    "count": 27
    },
    {
     "topic": "javascript",
-    "count": 19
+    "count": 20
    },
    {
     "topic": "codex",
-    "count": 19
+    "count": 18
    },
    {
     "topic": "agent-skills",
@@ -37,31 +37,27 @@
    },
    {
     "topic": "claude",
-    "count": 13
+    "count": 14
    },
    {
-    "topic": "android",
-    "count": 9
+    "topic": "deepseek",
+    "count": 10
    },
    {
     "topic": "automation",
     "count": 9
    },
    {
-    "topic": "deepseek",
-    "count": 9
+    "topic": "android",
+    "count": 8
    },
    {
     "topic": "cli",
     "count": 8
    },
    {
-    "topic": "linux",
-    "count": 8
-   },
-   {
     "topic": "llm",
-    "count": 7
+    "count": 8
    },
    {
     "topic": "react",
@@ -73,6 +69,10 @@
    },
    {
     "topic": "hacktoberfest",
+    "count": 7
+   },
+   {
+    "topic": "linux",
     "count": 7
    },
    {
@@ -112,6 +112,10 @@
     "count": 6
    },
    {
+    "topic": "developer-tools",
+    "count": 5
+   },
+   {
     "topic": "mcp",
     "count": 5
    },
@@ -128,10 +132,6 @@
     "count": 5
    },
    {
-    "topic": "electron",
-    "count": 5
-   },
-   {
     "topic": "go",
     "count": 5
    },
@@ -144,11 +144,19 @@
     "count": 5
    },
    {
+    "topic": "claude-code-plugin",
+    "count": 5
+   },
+   {
+    "topic": "dsh-plugin",
+    "count": 4
+   },
+   {
     "topic": "coding",
     "count": 4
    },
    {
-    "topic": "developer-tools",
+    "topic": "dsh",
     "count": 4
    },
    {
@@ -156,19 +164,11 @@
     "count": 4
    },
    {
+    "topic": "electron",
+    "count": 4
+   },
+   {
     "topic": "golang",
-    "count": 4
-   },
-   {
-    "topic": "cross-platform",
-    "count": 4
-   },
-   {
-    "topic": "flutter",
-    "count": 4
-   },
-   {
-    "topic": "agent",
     "count": 4
    }
   ],
@@ -176,19 +176,19 @@
    {
     "id": "llm",
     "label": "AI/LLM",
-    "count": 69,
+    "count": 67,
     "topics": [
      {
       "topic": "ai",
-      "count": 28
+      "count": 27
      },
      {
       "topic": "ai-agents",
-      "count": 26
+      "count": 27
      },
      {
       "topic": "llm",
-      "count": 7
+      "count": 8
      },
      {
       "topic": "ai-agent",
@@ -323,10 +323,6 @@
       "count": 1
      },
      {
-      "topic": "ai-companion",
-      "count": 1
-     },
-     {
       "topic": "ai-generated-code",
       "count": 1
      },
@@ -340,18 +336,6 @@
      },
      {
       "topic": "ai-coding-agents",
-      "count": 1
-     },
-     {
-      "topic": "ai-avatar",
-      "count": 1
-     },
-     {
-      "topic": "ai-avatar-generator",
-      "count": 1
-     },
-     {
-      "topic": "ai-avatars",
       "count": 1
      },
      {
@@ -379,11 +363,11 @@
    {
     "id": "agents",
     "label": "Agents",
-    "count": 48,
+    "count": 49,
     "topics": [
      {
       "topic": "ai-agents",
-      "count": 26
+      "count": 27
      },
      {
       "topic": "agent-skills",
@@ -510,15 +494,15 @@
    {
     "id": "claude",
     "label": "Claude",
-    "count": 42,
+    "count": 41,
     "topics": [
      {
       "topic": "claude-code",
-      "count": 36
+      "count": 35
      },
      {
       "topic": "claude",
-      "count": 13
+      "count": 14
      },
      {
       "topic": "claude-skills",
@@ -530,7 +514,11 @@
      },
      {
       "topic": "claude-code-plugin",
-      "count": 4
+      "count": 5
+     },
+     {
+      "topic": "claude-desktop",
+      "count": 2
      },
      {
       "topic": "claude-agent-sdk",
@@ -549,10 +537,6 @@
       "count": 1
      },
      {
-      "topic": "claude-desktop",
-      "count": 1
-     },
-     {
       "topic": "anthropic-claude",
       "count": 1
      }
@@ -561,19 +545,19 @@
    {
     "id": "devtools",
     "label": "DevTools",
-    "count": 40,
+    "count": 41,
     "topics": [
      {
       "topic": "developer-tools",
-      "count": 4
+      "count": 5
      },
      {
       "topic": "claude-code-plugin",
-      "count": 4
+      "count": 5
      },
      {
       "topic": "dsh-plugin",
-      "count": 3
+      "count": 4
      },
      {
       "topic": "framework",
@@ -696,10 +680,6 @@
       "count": 1
      },
      {
-      "topic": "ai-avatar-generator",
-      "count": 1
-     },
-     {
       "topic": "chatgpt-api",
       "count": 1
      }
@@ -708,15 +688,15 @@
    {
     "id": "apps",
     "label": "Apps",
-    "count": 30,
+    "count": 28,
     "topics": [
      {
       "topic": "android",
-      "count": 9
+      "count": 8
      },
      {
       "topic": "electron",
-      "count": 5
+      "count": 4
      },
      {
       "topic": "desktop-app",
@@ -744,6 +724,10 @@
      },
      {
       "topic": "macos",
+      "count": 2
+     },
+     {
+      "topic": "claude-desktop",
       "count": 2
      },
      {
@@ -787,15 +771,7 @@
       "count": 1
      },
      {
-      "topic": "claude-desktop",
-      "count": 1
-     },
-     {
       "topic": "electron-app",
-      "count": 1
-     },
-     {
-      "topic": "linux-app",
       "count": 1
      },
      {
@@ -953,11 +929,11 @@
    {
     "id": "codex",
     "label": "Codex",
-    "count": 20,
+    "count": 19,
     "topics": [
      {
       "topic": "codex",
-      "count": 19
+      "count": 18
      },
      {
       "topic": "codex-design",
@@ -1107,7 +1083,7 @@
    {
     "id": "games",
     "label": "Games",
-    "count": 5,
+    "count": 6,
     "topics": [
      {
       "topic": "game-engine",
@@ -1123,6 +1099,10 @@
      },
      {
       "topic": "ai-game-generator",
+      "count": 1
+     },
+     {
+      "topic": "game-port",
       "count": 1
      },
      {
@@ -1204,14 +1184,10 @@
    {
     "id": "security",
     "label": "Security",
-    "count": 2,
+    "count": 1,
     "topics": [
      {
       "topic": "cybersecurity",
-      "count": 1
-     },
-     {
-      "topic": "security",
       "count": 1
      }
     ]
@@ -1225,12 +1201,12 @@
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
    "url": "https://github.com/morluto/rea",
    "homepage": "https://rea.tools",
-   "stars": 491261,
-   "forks": 118585,
+   "stars": 491601,
+   "forks": 118628,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-04-14T00:51:32Z",
-   "pushed": "2026-12-06T19:04:00Z",
+   "pushed": "2026-12-07T04:00:50Z",
    "topics": [
     "agent-skills",
     "ai",
@@ -1252,15 +1228,15 @@
     "web"
    ],
    "category": "Agents",
-   "stars7d": 61
+   "stars7d": 74
   },
   {
    "name": "freeCodeCamp/freeCodeCamp",
    "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
    "homepage": "https://contribute.freecodecamp.org",
-   "stars": 459983,
-   "forks": 47386,
+   "stars": 459998,
+   "forks": 47382,
    "lang": "TypeScript",
    "license": "BSD-3-Clause",
    "created": "2014-12-24T17:49:19Z",
@@ -1277,19 +1253,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 132
+   "stars7d": 70
   },
   {
    "name": "openclaw/openclaw",
    "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
    "url": "https://github.com/openclaw/openclaw",
    "homepage": "https://openclaw.ai",
-   "stars": 395735,
-   "forks": 83095,
+   "stars": 395747,
+   "forks": 83100,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2025-11-24T10:16:47Z",
-   "pushed": "2026-12-06T19:06:44Z",
+   "pushed": "2026-12-07T04:05:25Z",
    "topics": [
     "ai",
     "assistant",
@@ -1311,24 +1287,24 @@
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/mattpocock/skills",
    "homepage": "https://aihero.dev/skills",
-   "stars": 341110,
-   "forks": 28957,
+   "stars": 341381,
+   "forks": 28975,
    "lang": "Shell",
    "license": "MIT",
    "created": "2026-02-03T11:15:53Z",
-   "pushed": "2026-12-06T13:30:16Z",
+   "pushed": "2026-12-06T19:35:47Z",
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 252
+   "stars7d": 87
   },
   {
    "name": "obra/superpowers",
    "desc": "An agentic skills framework & software development methodology that works.",
    "url": "https://github.com/obra/superpowers",
    "homepage": null,
-   "stars": 333791,
-   "forks": 29937,
+   "stars": 334014,
+   "forks": 29949,
    "lang": "Shell",
    "license": "MIT",
    "created": "2025-10-09T19:45:18Z",
@@ -1349,15 +1325,15 @@
     "agents"
    ],
    "category": "Agents",
-   "stars7d": 268
+   "stars7d": 274
   },
   {
    "name": "affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "url": "https://github.com/affaan-m/ECC",
    "homepage": "https://ecc.tools",
-   "stars": 317595,
-   "forks": 46515,
+   "stars": 317789,
+   "forks": 46538,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2026-01-18T00:51:51Z",
@@ -1380,15 +1356,15 @@
     "mcp"
    ],
    "category": "Agents",
-   "stars7d": 84
+   "stars7d": 88
   },
   {
    "name": "deepseek-ai/deepseek-harness",
    "desc": "DeepSeek Harness: Everything is a Plugin.",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "homepage": "https://deepseek.com/harness",
-   "stars": 291545,
-   "forks": 36600,
+   "stars": 291655,
+   "forks": 36620,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-08-13T11:56:32Z",
@@ -1405,14 +1381,14 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 72
+   "stars7d": 149
   },
   {
    "name": "996icu/996.ICU",
    "desc": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
    "url": "https://github.com/996icu/996.ICU",
    "homepage": "https://996.icu",
-   "stars": 277239,
+   "stars": 277238,
    "forks": 20595,
    "lang": null,
    "license": "NOASSERTION",
@@ -1421,19 +1397,19 @@
    "topics": [],
    "groups": [],
    "category": "Other",
-   "stars7d": 63
+   "stars7d": 64
   },
   {
    "name": "NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
    "url": "https://github.com/NousResearch/hermes-agent",
    "homepage": "https://hermes-agent.nousresearch.com",
-   "stars": 268748,
-   "forks": 61262,
+   "stars": 268801,
+   "forks": 61289,
    "lang": "Python",
    "license": "MIT",
    "created": "2025-07-22T22:22:28Z",
-   "pushed": "2026-12-06T19:06:36Z",
+   "pushed": "2026-12-07T03:54:46Z",
    "topics": [
     "ai",
     "ai-agent",
@@ -1451,35 +1427,35 @@
     "codex"
    ],
    "category": "Agents",
-   "stars7d": 7
+   "stars7d": 6
   },
   {
    "name": "torvalds/linux",
    "desc": "Linux kernel source tree",
    "url": "https://github.com/torvalds/linux",
    "homepage": null,
-   "stars": 257339,
-   "forks": 67168,
+   "stars": 257576,
+   "forks": 67174,
    "lang": "C",
    "license": "NOASSERTION",
    "created": "2011-09-04T22:48:12Z",
-   "pushed": "2026-12-06T18:10:24Z",
+   "pushed": "2026-12-06T22:40:18Z",
    "topics": [],
    "groups": [],
    "category": "Other",
-   "stars7d": 179
+   "stars7d": 269
   },
   {
    "name": "react/react",
    "desc": "The library for web and native user interfaces.",
    "url": "https://github.com/react/react",
    "homepage": "https://react.dev",
-   "stars": 252466,
-   "forks": 52142,
+   "stars": 252502,
+   "forks": 52138,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2013-05-24T16:15:54Z",
-   "pushed": "2026-12-06T01:57:20Z",
+   "pushed": "2026-12-06T21:23:00Z",
    "topics": [
     "declarative",
     "frontend",
@@ -1493,35 +1469,35 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 53
+   "stars7d": 75
   },
   {
    "name": "anomalyco/opencode",
    "desc": "The open source coding agent.",
    "url": "https://github.com/anomalyco/opencode",
    "homepage": "https://opencode.ai",
-   "stars": 231384,
-   "forks": 31643,
+   "stars": 231450,
+   "forks": 31653,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2025-04-30T20:08:00Z",
-   "pushed": "2026-12-06T19:03:09Z",
+   "pushed": "2026-12-07T04:02:03Z",
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 29
+   "stars7d": 48
   },
   {
    "name": "firecrawl/firecrawl",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "url": "https://github.com/firecrawl/firecrawl",
    "homepage": "https://firecrawl.dev",
-   "stars": 217524,
-   "forks": 11656,
+   "stars": 217644,
+   "forks": 11659,
    "lang": "TypeScript",
    "license": "AGPL-3.0",
    "created": "2024-04-15T21:02:29Z",
-   "pushed": "2026-12-05T19:57:41Z",
+   "pushed": "2026-12-06T23:37:49Z",
    "topics": [
     "ai",
     "ai-agents",
@@ -1538,19 +1514,19 @@
     "web"
    ],
    "category": "Agents",
-   "stars7d": 224
+   "stars7d": 234
   },
   {
    "name": "yt-dlp/yt-dlp",
    "desc": "A feature-rich command-line audio/video downloader",
    "url": "https://github.com/yt-dlp/yt-dlp",
    "homepage": "https://discord.gg/H5MNcFW63r",
-   "stars": 213396,
-   "forks": 18962,
+   "stars": 213470,
+   "forks": 18973,
    "lang": "Python",
    "license": "Unlicense",
    "created": "2020-10-26T04:22:55Z",
-   "pushed": "2026-12-06T13:12:42Z",
+   "pushed": "2026-12-06T23:03:52Z",
    "topics": [
     "cli",
     "downloader",
@@ -1564,19 +1540,19 @@
     "cli"
    ],
    "category": "CLI",
-   "stars7d": 204
+   "stars7d": 61
   },
   {
    "name": "n8n-io/n8n",
    "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
    "url": "https://github.com/n8n-io/n8n",
    "homepage": "https://n8n.io",
-   "stars": 213311,
-   "forks": 61765,
+   "stars": 213349,
+   "forks": 61770,
    "lang": "TypeScript",
    "license": "NOASSERTION",
    "created": "2019-06-22T09:24:21Z",
-   "pushed": "2026-12-06T17:18:17Z",
+   "pushed": "2026-12-07T02:50:59Z",
    "topics": [
     "ai",
     "apis",
@@ -1594,15 +1570,15 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 35
+   "stars7d": 21
   },
   {
    "name": "vuejs/vue",
    "desc": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
    "url": "https://github.com/vuejs/vue",
    "homepage": "http://v2.vuejs.org",
-   "stars": 211890,
-   "forks": 33740,
+   "stars": 211908,
+   "forks": 33735,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2013-07-29T03:24:51Z",
@@ -1618,15 +1594,15 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 81
+   "stars7d": 95
   },
   {
    "name": "massgravel/Microsoft-Activation-Scripts",
    "desc": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
    "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
    "homepage": "https://massgrave.dev",
-   "stars": 202288,
-   "forks": 19045,
+   "stars": 202331,
+   "forks": 19044,
    "lang": "Batchfile",
    "license": "GPL-3.0",
    "created": "2020-01-12T23:03:34Z",
@@ -1643,19 +1619,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 262
+   "stars7d": 260
   },
   {
    "name": "tensorflow/tensorflow",
    "desc": "An Open Source Machine Learning Framework for Everyone",
    "url": "https://github.com/tensorflow/tensorflow",
    "homepage": "https://tensorflow.org",
-   "stars": 201424,
-   "forks": 77326,
+   "stars": 201452,
+   "forks": 77324,
    "lang": "C++",
    "license": "Apache-2.0",
    "created": "2015-11-07T01:19:20Z",
-   "pushed": "2026-12-06T18:39:35Z",
+   "pushed": "2026-12-07T04:04:23Z",
    "topics": [
     "deep-learning",
     "deep-neural-networks",
@@ -1670,15 +1646,15 @@
     "llm"
    ],
    "category": "DevTools",
-   "stars7d": 27
+   "stars7d": 62
   },
   {
    "name": "microsoft/markitdown",
    "desc": "Python tool for converting files and office documents to Markdown.",
    "url": "https://github.com/microsoft/markitdown",
    "homepage": null,
-   "stars": 200080,
-   "forks": 15255,
+   "stars": 200135,
+   "forks": 15266,
    "lang": "Python",
    "license": "MIT",
    "created": "2024-11-13T19:56:40Z",
@@ -1697,19 +1673,19 @@
     "llm"
    ],
    "category": "Extensions",
-   "stars7d": 85
+   "stars7d": 57
   },
   {
    "name": "microsoft/vscode",
    "desc": "Visual Studio Code",
    "url": "https://github.com/microsoft/vscode",
    "homepage": "https://code.visualstudio.com",
-   "stars": 195524,
-   "forks": 43923,
+   "stars": 195748,
+   "forks": 43892,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2015-09-03T20:23:38Z",
-   "pushed": "2026-12-06T19:05:49Z",
+   "pushed": "2026-12-07T03:47:26Z",
    "topics": [
     "editor",
     "electron",
@@ -1721,15 +1697,15 @@
     "apps"
    ],
    "category": "Extensions",
-   "stars7d": 13
+   "stars7d": 29
   },
   {
    "name": "ultraworkers/claw-code",
    "desc": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
    "url": "https://github.com/ultraworkers/claw-code",
    "homepage": null,
-   "stars": 194633,
-   "forks": 106849,
+   "stars": 194629,
+   "forks": 106842,
    "lang": "Rust",
    "license": "MIT",
    "created": "2026-03-31T08:58:08Z",
@@ -1737,15 +1713,15 @@
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 116
+   "stars7d": 117
   },
   {
    "name": "ohmyzsh/ohmyzsh",
    "desc": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
    "url": "https://github.com/ohmyzsh/ohmyzsh",
    "homepage": "https://ohmyz.sh",
-   "stars": 191196,
-   "forks": 27042,
+   "stars": 191201,
+   "forks": 27040,
    "lang": "Shell",
    "license": "MIT",
    "created": "2009-08-28T18:15:37Z",
@@ -1766,15 +1742,15 @@
     "devtools"
    ],
    "category": "CLI",
-   "stars7d": 69
+   "stars7d": 141
   },
   {
    "name": "ollama/ollama",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "url": "https://github.com/ollama/ollama",
    "homepage": "https://ollama.com",
-   "stars": 189367,
-   "forks": 19438,
+   "stars": 189405,
+   "forks": 19442,
    "lang": "Go",
    "license": "MIT",
    "created": "2023-06-26T19:39:32Z",
@@ -1793,19 +1769,19 @@
     "llm"
    ],
    "category": "Other",
-   "stars7d": 53
+   "stars7d": 119
   },
   {
    "name": "Significant-Gravitas/AutoGPT",
    "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
    "homepage": "https://agpt.co",
-   "stars": 188309,
-   "forks": 45820,
+   "stars": 188319,
+   "forks": 45821,
    "lang": "Python",
    "license": "NOASSERTION",
    "created": "2023-03-16T09:21:07Z",
-   "pushed": "2026-12-06T19:06:26Z",
+   "pushed": "2026-12-07T03:58:00Z",
    "topics": [
     "agentic-ai",
     "agentic-workflow",
@@ -1822,15 +1798,15 @@
     "llm"
    ],
    "category": "Agents",
-   "stars7d": 13
+   "stars7d": 14
   },
   {
    "name": "getify/You-Dont-Know-JS",
    "desc": "A book series (2 published editions) on the JS language.",
    "url": "https://github.com/getify/You-Dont-Know-JS",
    "homepage": "https://www.amazon.com/dp/B085XXCJ7X",
-   "stars": 184838,
-   "forks": 33281,
+   "stars": 184841,
+   "forks": 33278,
    "lang": null,
    "license": "NOASSERTION",
    "created": "2013-11-16T02:37:24Z",
@@ -1847,19 +1823,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 41
+   "stars7d": 42
   },
   {
    "name": "flutter/flutter",
    "desc": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
    "url": "https://github.com/flutter/flutter",
    "homepage": "https://flutter.dev",
-   "stars": 181645,
-   "forks": 32002,
+   "stars": 181660,
+   "forks": 31999,
    "lang": "Dart",
    "license": "BSD-3-Clause",
    "created": "2015-03-06T22:54:58Z",
-   "pushed": "2026-12-06T16:47:11Z",
+   "pushed": "2026-12-07T03:37:14Z",
    "topics": [
     "android",
     "app-framework",
@@ -1875,15 +1851,15 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 24
+   "stars7d": 19
   },
   {
    "name": "github/gitignore",
    "desc": "A collection of useful .gitignore templates",
    "url": "https://github.com/github/gitignore",
    "homepage": null,
-   "stars": 176512,
-   "forks": 81958,
+   "stars": 176710,
+   "forks": 81955,
    "lang": null,
    "license": "CC0-1.0",
    "created": "2010-11-08T20:17:14Z",
@@ -1894,19 +1870,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 54
+   "stars7d": 254
   },
   {
    "name": "twbs/bootstrap",
    "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
    "url": "https://github.com/twbs/bootstrap",
    "homepage": "https://getbootstrap.com",
-   "stars": 175145,
-   "forks": 79076,
+   "stars": 175147,
+   "forks": 79067,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2011-07-29T21:19:00Z",
-   "pushed": "2026-12-05T01:40:41Z",
+   "pushed": "2026-12-06T22:15:47Z",
    "topics": [
     "bootstrap",
     "css",
@@ -1921,15 +1897,15 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 29
+   "stars7d": 34
   },
   {
    "name": "msitarzewski/agency-agents",
    "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
    "url": "https://github.com/msitarzewski/agency-agents",
    "homepage": null,
-   "stars": 173376,
-   "forks": 28363,
+   "stars": 173414,
+   "forks": 28369,
    "lang": "Shell",
    "license": "MIT",
    "created": "2025-10-13T12:12:29Z",
@@ -1937,19 +1913,19 @@
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 246
+   "stars7d": 249
   },
   {
    "name": "huggingface/transformers",
    "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
    "url": "https://github.com/huggingface/transformers",
    "homepage": "https://huggingface.co/transformers",
-   "stars": 169694,
+   "stars": 169711,
    "forks": 35417,
    "lang": "Python",
    "license": "Apache-2.0",
    "created": "2018-10-29T13:56:00Z",
-   "pushed": "2026-12-06T01:29:48Z",
+   "pushed": "2026-12-07T04:03:40Z",
    "topics": [
     "audio",
     "deep-learning",
@@ -1964,15 +1940,15 @@
     "llm"
    ],
    "category": "DevTools",
-   "stars7d": 49
+   "stars7d": 20
   },
   {
    "name": "AUTOMATIC1111/stable-diffusion-webui",
    "desc": "Stable Diffusion web UI",
    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
    "homepage": null,
-   "stars": 165420,
-   "forks": 30966,
+   "stars": 165419,
+   "forks": 30964,
    "lang": "Python",
    "license": "AGPL-3.0",
    "created": "2022-08-22T14:05:26Z",
@@ -1998,12 +1974,12 @@
    "desc": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
    "homepage": "https://www.clashverge.dev",
-   "stars": 162832,
-   "forks": 11711,
+   "stars": 162881,
+   "forks": 11713,
    "lang": "TypeScript",
    "license": "GPL-3.0",
    "created": "2023-11-21T18:24:03Z",
-   "pushed": "2026-12-06T18:47:27Z",
+   "pushed": "2026-12-07T03:36:58Z",
    "topics": [
     "clash",
     "clash-meta",
@@ -2018,19 +1994,19 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 141
+   "stars7d": 213
   },
   {
    "name": "langgenius/dify",
    "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
    "url": "https://github.com/langgenius/dify",
    "homepage": "https://dify.ai",
-   "stars": 162520,
+   "stars": 162546,
    "forks": 25678,
    "lang": "Python",
    "license": "NOASSERTION",
    "created": "2023-04-12T07:40:24Z",
-   "pushed": "2026-12-06T16:33:27Z",
+   "pushed": "2026-12-07T04:05:03Z",
    "topics": [
     "agent",
     "agentic-ai",
@@ -2049,47 +2025,19 @@
     "claude"
    ],
    "category": "Agents",
-   "stars7d": 19
-  },
-  {
-   "name": "open-webui/open-webui",
-   "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "url": "https://github.com/open-webui/open-webui",
-   "homepage": "https://openwebui.com",
-   "stars": 160371,
-   "forks": 23277,
-   "lang": "Svelte",
-   "license": "NOASSERTION",
-   "created": "2023-10-06T22:08:27Z",
-   "pushed": "2026-12-06T19:04:08Z",
-   "topics": [
-    "ai",
-    "llm",
-    "llm-ui",
-    "llm-webui",
-    "llms",
-    "mcp",
-    "ollama",
-    "ollama-webui"
-   ],
-   "groups": [
-    "llm",
-    "mcp"
-   ],
-   "category": "Agents",
-   "stars7d": 25
+   "stars7d": 17
   },
   {
    "name": "stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "url": "https://github.com/stablyai/orca",
    "homepage": "https://orca.dev",
-   "stars": 159903,
-   "forks": 10309,
+   "stars": 160877,
+   "forks": 10361,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-03-17T03:28:57Z",
-   "pushed": "2026-12-06T19:05:17Z",
+   "pushed": "2026-12-07T04:05:53Z",
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -2108,19 +2056,47 @@
     "codex"
    ],
    "category": "Agents",
-   "stars7d": 19
+   "stars7d": 68
+  },
+  {
+   "name": "open-webui/open-webui",
+   "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+   "url": "https://github.com/open-webui/open-webui",
+   "homepage": "https://openwebui.com",
+   "stars": 160391,
+   "forks": 23280,
+   "lang": "Svelte",
+   "license": "NOASSERTION",
+   "created": "2023-10-06T22:08:27Z",
+   "pushed": "2026-12-07T03:22:13Z",
+   "topics": [
+    "ai",
+    "llm",
+    "llm-ui",
+    "llm-webui",
+    "llms",
+    "mcp",
+    "ollama",
+    "ollama-webui"
+   ],
+   "groups": [
+    "llm",
+    "mcp"
+   ],
+   "category": "Agents",
+   "stars7d": 50
   },
   {
    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "homepage": "https://www.uupm.cc/",
-   "stars": 159842,
-   "forks": 16821,
+   "stars": 160009,
+   "forks": 16835,
    "lang": "Python",
    "license": "MIT",
    "created": "2025-11-30T11:36:31Z",
-   "pushed": "2026-12-06T13:04:29Z",
+   "pushed": "2026-12-07T04:04:47Z",
    "topics": [
     "ai-skills",
     "antigravity",
@@ -2141,19 +2117,19 @@
     "cursor"
    ],
    "category": "Agents",
-   "stars7d": 263
+   "stars7d": 265
   },
   {
    "name": "farion1231/cc-switch",
    "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
    "url": "https://github.com/farion1231/cc-switch",
    "homepage": "https://ccswitch.io",
-   "stars": 159482,
-   "forks": 10403,
+   "stars": 159533,
+   "forks": 10400,
    "lang": "Rust",
    "license": "MIT",
    "created": "2025-08-04T14:16:16Z",
-   "pushed": "2026-12-06T14:53:58Z",
+   "pushed": "2026-12-07T02:05:30Z",
    "topics": [
     "ai-tools",
     "claude-code",
@@ -2171,15 +2147,15 @@
     "apps"
    ],
    "category": "Agents",
-   "stars7d": 210
+   "stars7d": 191
   },
   {
    "name": "Graphify-Labs/graphify",
    "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "url": "https://github.com/Graphify-Labs/graphify",
    "homepage": "graphify.com",
-   "stars": 157743,
-   "forks": 15181,
+   "stars": 157879,
+   "forks": 15190,
    "lang": "Python",
    "license": "Apache-2.0",
    "created": "2026-04-03T15:49:07Z",
@@ -2202,19 +2178,19 @@
     "cursor"
    ],
    "category": "Agents",
-   "stars7d": 151
+   "stars7d": 193
   },
   {
    "name": "langflow-ai/langflow",
    "desc": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
    "url": "https://github.com/langflow-ai/langflow",
    "homepage": "http://www.langflow.org",
-   "stars": 157122,
-   "forks": 10505,
+   "stars": 157128,
+   "forks": 10504,
    "lang": "Python",
    "license": "MIT",
    "created": "2023-02-08T22:28:03Z",
-   "pushed": "2026-12-06T02:58:18Z",
+   "pushed": "2026-12-07T00:26:05Z",
    "topics": [
     "agents",
     "chatgpt",
@@ -2229,15 +2205,15 @@
     "web"
    ],
    "category": "Agents",
-   "stars7d": 33
+   "stars7d": 16
   },
   {
    "name": "Genymobile/scrcpy",
    "desc": "Display and control your Android device",
    "url": "https://github.com/Genymobile/scrcpy",
    "homepage": null,
-   "stars": 156719,
-   "forks": 14359,
+   "stars": 156749,
+   "forks": 14360,
    "lang": "C",
    "license": "Apache-2.0",
    "created": "2017-11-21T18:00:27Z",
@@ -2256,15 +2232,15 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 78
+   "stars7d": 84
   },
   {
    "name": "github/spec-kit",
    "desc": "💫 Toolkit to help you get started with SDD or any other process!",
    "url": "https://github.com/github/spec-kit",
    "homepage": "https://github.github.com/spec-kit/",
-   "stars": 154140,
-   "forks": 13844,
+   "stars": 154192,
+   "forks": 13849,
    "lang": "Python",
    "license": "MIT",
    "created": "2025-08-21T22:54:31Z",
@@ -2283,19 +2259,19 @@
     "agents"
    ],
    "category": "Agents",
-   "stars7d": 204
+   "stars7d": 114
   },
   {
    "name": "langchain-ai/langchain",
    "desc": "The agent engineering platform.",
    "url": "https://github.com/langchain-ai/langchain",
    "homepage": "https://docs.langchain.com/langchain/",
-   "stars": 150447,
-   "forks": 25248,
+   "stars": 150458,
+   "forks": 25247,
    "lang": "Python",
    "license": "MIT",
    "created": "2022-10-17T02:58:36Z",
-   "pushed": "2026-12-06T17:54:41Z",
+   "pushed": "2026-12-07T02:05:31Z",
    "topics": [
     "agents",
     "ai",
@@ -2313,19 +2289,19 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 76
+   "stars7d": 69
   },
   {
    "name": "Comfy-Org/ComfyUI",
    "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
    "url": "https://github.com/Comfy-Org/ComfyUI",
    "homepage": "https://www.comfy.org/",
-   "stars": 150228,
-   "forks": 17992,
+   "stars": 150277,
+   "forks": 17996,
    "lang": "Python",
    "license": "GPL-3.0",
    "created": "2023-01-17T03:15:56Z",
-   "pushed": "2026-12-06T18:04:50Z",
+   "pushed": "2026-12-07T02:38:44Z",
    "topics": [
     "ai",
     "comfy",
@@ -2338,7 +2314,35 @@
     "llm"
    ],
    "category": "DevTools",
-   "stars7d": 140
+   "stars7d": 129
+  },
+  {
+   "name": "harry0703/MoneyPrinterTurbo",
+   "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "homepage": null,
+   "stars": 148067,
+   "forks": 23917,
+   "lang": "Python",
+   "license": "MIT",
+   "created": "2024-03-11T02:57:34Z",
+   "pushed": "2026-12-03T23:10:06Z",
+   "topics": [
+    "ai-video-generator",
+    "content-creation",
+    "ffmpeg",
+    "instagram-reels",
+    "llm",
+    "python",
+    "short-video",
+    "subtitles"
+   ],
+   "groups": [
+    "devtools",
+    "llm"
+   ],
+   "category": "DevTools",
+   "stars7d": 257
   },
   {
    "name": "airbnb/javascript",
@@ -2363,47 +2367,19 @@
    ],
    "groups": [],
    "category": "DevTools",
-   "stars7d": 36
-  },
-  {
-   "name": "harry0703/MoneyPrinterTurbo",
-   "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-   "homepage": null,
-   "stars": 147975,
-   "forks": 23903,
-   "lang": "Python",
-   "license": "MIT",
-   "created": "2024-03-11T02:57:34Z",
-   "pushed": "2026-12-03T23:10:06Z",
-   "topics": [
-    "ai-video-generator",
-    "content-creation",
-    "ffmpeg",
-    "instagram-reels",
-    "llm",
-    "python",
-    "short-video",
-    "subtitles"
-   ],
-   "groups": [
-    "devtools",
-    "llm"
-   ],
-   "category": "DevTools",
-   "stars7d": 259
+   "stars7d": 37
   },
   {
    "name": "iptv-org/iptv",
    "desc": "Collection of publicly available IPTV channels from all over the world",
    "url": "https://github.com/iptv-org/iptv",
    "homepage": "https://iptv-org.github.io",
-   "stars": 145945,
-   "forks": 8720,
+   "stars": 145980,
+   "forks": 8723,
    "lang": "TypeScript",
    "license": "Unlicense",
    "created": "2018-11-14T22:00:57Z",
-   "pushed": "2026-12-06T05:01:55Z",
+   "pushed": "2026-12-07T00:12:54Z",
    "topics": [
     "iptv",
     "m3u",
@@ -2413,19 +2389,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 91
+   "stars7d": 26
   },
   {
    "name": "vercel/next.js",
    "desc": "The React Framework",
    "url": "https://github.com/vercel/next.js",
    "homepage": "https://nextjs.org",
-   "stars": 143973,
+   "stars": 143992,
    "forks": 32684,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2016-10-05T23:32:51Z",
-   "pushed": "2026-12-06T19:05:32Z",
+   "pushed": "2026-12-07T00:34:32Z",
    "topics": [
     "blog",
     "browser",
@@ -2441,19 +2417,19 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 15
+   "stars7d": 27
   },
   {
    "name": "garrytan/gstack",
    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "url": "https://github.com/garrytan/gstack",
    "homepage": null,
-   "stars": 142693,
-   "forks": 21244,
+   "stars": 142732,
+   "forks": 21248,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-03-11T21:22:45Z",
-   "pushed": "2026-12-06T19:05:32Z",
+   "pushed": "2026-12-07T03:54:26Z",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -2469,19 +2445,19 @@
     "codex"
    ],
    "category": "Agents",
-   "stars7d": 102
+   "stars7d": 78
   },
   {
    "name": "microsoft/PowerToys",
    "desc": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
    "url": "https://github.com/microsoft/PowerToys",
    "homepage": null,
-   "stars": 141852,
-   "forks": 8788,
+   "stars": 141862,
+   "forks": 8780,
    "lang": "C",
    "license": "MIT",
    "created": "2019-05-01T17:44:02Z",
-   "pushed": "2026-12-06T18:46:20Z",
+   "pushed": "2026-12-07T02:59:48Z",
    "topics": [
     "advanced-paste",
     "color-picker",
@@ -2496,14 +2472,14 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 55
+   "stars7d": 53
   },
   {
    "name": "ytdl-org/youtube-dl",
    "desc": "Command-line program to download videos from YouTube.com and other video sites",
    "url": "https://github.com/ytdl-org/youtube-dl",
    "homepage": "http://ytdl-org.github.io/youtube-dl/",
-   "stars": 141734,
+   "stars": 141733,
    "forks": 10675,
    "lang": "Python",
    "license": "Unlicense",
@@ -2512,19 +2488,19 @@
    "topics": [],
    "groups": [],
    "category": "CLI",
-   "stars7d": 93
+   "stars7d": 91
   },
   {
    "name": "golang/go",
    "desc": "The Go programming language",
    "url": "https://github.com/golang/go",
    "homepage": "https://go.dev",
-   "stars": 139517,
+   "stars": 139546,
    "forks": 20107,
    "lang": "Go",
    "license": "BSD-3-Clause",
    "created": "2014-08-19T04:33:40Z",
-   "pushed": "2026-12-06T14:02:45Z",
+   "pushed": "2026-12-07T03:22:26Z",
    "topics": [
     "go",
     "golang",
@@ -2540,46 +2516,46 @@
    "desc": "LLM inference in C/C++",
    "url": "https://github.com/ggml-org/llama.cpp",
    "homepage": "https://llama.app",
-   "stars": 137901,
-   "forks": 26726,
+   "stars": 137968,
+   "forks": 26742,
    "lang": "C++",
    "license": "MIT",
    "created": "2023-03-10T18:58:00Z",
-   "pushed": "2026-12-06T18:52:44Z",
+   "pushed": "2026-12-07T04:05:44Z",
    "topics": [
     "ggml"
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 59
+   "stars7d": 28
   },
   {
    "name": "openai/codex",
    "desc": "Lightweight coding agent that runs in your terminal",
    "url": "https://github.com/openai/codex",
    "homepage": null,
-   "stars": 137472,
-   "forks": 21773,
+   "stars": 137497,
+   "forks": 21770,
    "lang": "Rust",
    "license": "Apache-2.0",
    "created": "2025-04-13T05:37:54Z",
-   "pushed": "2026-12-06T18:40:07Z",
+   "pushed": "2026-12-07T03:57:35Z",
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 16
+   "stars7d": 19
   },
   {
    "name": "excalidraw/excalidraw",
    "desc": "Virtual whiteboard for sketching hand-drawn like diagrams",
    "url": "https://github.com/excalidraw/excalidraw",
    "homepage": "https://excalidraw.com",
-   "stars": 137002,
+   "stars": 137022,
    "forks": 16509,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2020-01-02T01:04:43Z",
-   "pushed": "2026-12-06T18:51:22Z",
+   "pushed": "2026-12-06T23:09:17Z",
    "topics": [
     "canvas",
     "collaboration",
@@ -2591,19 +2567,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 38
+   "stars7d": 78
   },
   {
    "name": "rustdesk/rustdesk",
    "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
    "url": "https://github.com/rustdesk/rustdesk",
    "homepage": "https://rustdesk.com",
-   "stars": 133556,
-   "forks": 21801,
+   "stars": 133630,
+   "forks": 21820,
    "lang": "Rust",
    "license": "AGPL-3.0",
    "created": "2020-09-28T15:36:08Z",
-   "pushed": "2026-12-06T08:56:22Z",
+   "pushed": "2026-12-07T02:53:25Z",
    "topics": [
     "android",
     "anydesk",
@@ -2618,15 +2594,15 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 67
+   "stars7d": 117
   },
   {
    "name": "shadcn-ui/ui",
    "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
    "url": "https://github.com/shadcn-ui/ui",
    "homepage": "https://ui.shadcn.com",
-   "stars": 130078,
-   "forks": 11513,
+   "stars": 130105,
+   "forks": 11520,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2023-01-04T12:43:27Z",
@@ -2646,19 +2622,19 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 97
+   "stars7d": 113
   },
   {
    "name": "kubernetes/kubernetes",
    "desc": "Production-Grade Container Scheduling and Management",
    "url": "https://github.com/kubernetes/kubernetes",
    "homepage": "https://kubernetes.io",
-   "stars": 128966,
+   "stars": 128984,
    "forks": 45055,
    "lang": "Go",
    "license": "Apache-2.0",
    "created": "2014-06-06T22:56:04Z",
-   "pushed": "2026-12-06T18:57:13Z",
+   "pushed": "2026-12-06T23:30:19Z",
    "topics": [
     "cncf",
     "containers",
@@ -2667,19 +2643,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 2
+   "stars7d": 17
   },
   {
    "name": "react/react-native",
    "desc": "A framework for building native applications using React",
    "url": "https://github.com/react/react-native",
    "homepage": "https://reactnative.dev",
-   "stars": 127061,
-   "forks": 25466,
+   "stars": 127063,
+   "forks": 25465,
    "lang": "C++",
    "license": "MIT",
    "created": "2015-01-09T18:10:16Z",
-   "pushed": "2026-12-06T18:52:03Z",
+   "pushed": "2026-12-07T01:39:08Z",
    "topics": [
     "android",
     "app-framework",
@@ -2696,15 +2672,15 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 17
+   "stars7d": 19
   },
   {
    "name": "Leonxlnx/taste-skill",
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "url": "https://github.com/Leonxlnx/taste-skill",
    "homepage": "https://tasteskill.dev",
-   "stars": 126343,
-   "forks": 8579,
+   "stars": 126475,
+   "forks": 8585,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2026-02-19T21:44:05Z",
@@ -2729,31 +2705,31 @@
     "web"
    ],
    "category": "Agents",
-   "stars7d": 273
+   "stars7d": 280
   },
   {
    "name": "earendil-works/pi",
    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "url": "https://github.com/earendil-works/pi",
    "homepage": null,
-   "stars": 125881,
-   "forks": 16310,
+   "stars": 125939,
+   "forks": 16313,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2025-08-09T14:03:50Z",
-   "pushed": "2026-12-06T16:52:02Z",
+   "pushed": "2026-12-07T01:03:46Z",
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 161
+   "stars7d": 165
   },
   {
    "name": "TauricResearch/TradingAgents",
    "desc": "TradingAgents: Towards Agentic Finance Research",
    "url": "https://github.com/TauricResearch/TradingAgents",
    "homepage": "https://tauric.ai",
-   "stars": 125595,
-   "forks": 24022,
+   "stars": 125646,
+   "forks": 24037,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2024-12-28T03:31:08Z",
@@ -2770,19 +2746,19 @@
     "llm"
    ],
    "category": "Agents",
-   "stars7d": 165
+   "stars7d": 241
   },
   {
    "name": "electron/electron",
    "desc": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
    "url": "https://github.com/electron/electron",
    "homepage": "https://electronjs.org",
-   "stars": 124343,
-   "forks": 17944,
+   "stars": 124346,
+   "forks": 17945,
    "lang": "C++",
    "license": "MIT",
    "created": "2013-04-12T01:47:36Z",
-   "pushed": "2026-12-06T18:49:23Z",
+   "pushed": "2026-12-07T03:33:09Z",
    "topics": [
     "c-plus-plus",
     "chrome",
@@ -2798,46 +2774,19 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 31
-  },
-  {
-   "name": "debpalash/VoiceStudio",
-   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "url": "https://github.com/debpalash/VoiceStudio",
-   "homepage": "https://voicestudio.sh",
-   "stars": 124269,
-   "forks": 13935,
-   "lang": "Python",
-   "license": "AGPL-3.0",
-   "created": "2026-04-09T21:40:26Z",
-   "pushed": "2026-12-06T19:06:35Z",
-   "topics": [
-    "ai",
-    "audiobook",
-    "cuda",
-    "dubbing",
-    "elevenlabs-alternative",
-    "huggingface",
-    "local-first",
-    "mlx"
-   ],
-   "groups": [
-    "llm"
-   ],
-   "category": "Other",
-   "stars7d": 127
+   "stars7d": 26
   },
   {
    "name": "nodejs/node",
    "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
    "url": "https://github.com/nodejs/node",
    "homepage": "https://nodejs.org",
-   "stars": 123611,
-   "forks": 37954,
+   "stars": 123642,
+   "forks": 37955,
    "lang": "JavaScript",
    "license": "NOASSERTION",
    "created": "2014-11-26T19:57:11Z",
-   "pushed": "2026-12-06T18:57:56Z",
+   "pushed": "2026-12-06T22:16:22Z",
    "topics": [
     "javascript",
     "js",
@@ -2852,15 +2801,41 @@
     "apps"
    ],
    "category": "Other",
-   "stars7d": 13
+   "stars7d": 46
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "url": "https://github.com/pbakaus/impeccable",
+   "homepage": "https://impeccable.style",
+   "stars": 123112,
+   "forks": 7510,
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "created": "2025-11-16T01:52:04Z",
+   "pushed": "2026-12-07T04:01:47Z",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "groups": [
+    "agents",
+    "skills",
+    "llm"
+   ],
+   "category": "Agents",
+   "stars7d": 252
   },
   {
    "name": "addyosmani/agent-skills",
    "desc": "Production-grade engineering skills for AI coding agents.",
    "url": "https://github.com/addyosmani/agent-skills",
    "homepage": "https://skills.addy.ie",
-   "stars": 123026,
-   "forks": 12795,
+   "stars": 123111,
+   "forks": 12798,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2026-02-15T20:20:26Z",
@@ -2881,45 +2856,19 @@
     "cursor"
    ],
    "category": "Agents",
-   "stars7d": 81
-  },
-  {
-   "name": "pbakaus/impeccable",
-   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "url": "https://github.com/pbakaus/impeccable",
-   "homepage": "https://impeccable.style",
-   "stars": 122933,
-   "forks": 7500,
-   "lang": "Rust",
-   "license": "Apache-2.0",
-   "created": "2025-11-16T01:52:04Z",
-   "pushed": "2026-12-06T18:08:32Z",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "anti-slop",
-    "design",
-    "slop"
-   ],
-   "groups": [
-    "agents",
-    "skills",
-    "llm"
-   ],
-   "category": "Agents",
-   "stars7d": 242
+   "stars7d": 169
   },
   {
    "name": "browser-use/browser-use",
    "desc": "Browser Use: open source browser agent infrastructure",
    "url": "https://github.com/browser-use/browser-use",
    "homepage": "https://browser-use.com",
-   "stars": 122892,
-   "forks": 13766,
+   "stars": 122920,
+   "forks": 13772,
    "lang": "Python",
    "license": "MIT",
    "created": "2024-10-31T16:00:56Z",
-   "pushed": "2026-12-06T04:32:56Z",
+   "pushed": "2026-12-07T03:29:44Z",
    "topics": [
     "ai-agents",
     "ai-tools",
@@ -2936,19 +2885,19 @@
     "automation"
    ],
    "category": "Agents",
-   "stars7d": 133
+   "stars7d": 115
   },
   {
    "name": "rust-lang/rust",
    "desc": "Empowering everyone to build reliable and efficient software.",
    "url": "https://github.com/rust-lang/rust",
    "homepage": "https://www.rust-lang.org",
-   "stars": 122471,
-   "forks": 16645,
+   "stars": 122509,
+   "forks": 16646,
    "lang": "Rust",
    "license": "Apache-2.0",
    "created": "2010-06-16T20:39:03Z",
-   "pushed": "2026-12-06T18:52:53Z",
+   "pushed": "2026-12-07T02:07:33Z",
    "topics": [
     "compiler",
     "language",
@@ -2958,15 +2907,15 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 27
+   "stars7d": 38
   },
   {
    "name": "2dust/v2rayN",
    "desc": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
    "url": "https://github.com/2dust/v2rayN",
    "homepage": "https://v2rayn.2dust.link",
-   "stars": 122263,
-   "forks": 16476,
+   "stars": 122284,
+   "forks": 16477,
    "lang": "C#",
    "license": "GPL-3.0",
    "created": "2019-07-30T03:47:24Z",
@@ -2983,15 +2932,15 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 221
+   "stars7d": 220
   },
   {
    "name": "thedotmack/claude-mem",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
    "url": "https://github.com/thedotmack/claude-mem",
    "homepage": "https://claude-mem.ai",
-   "stars": 121988,
-   "forks": 10640,
+   "stars": 122037,
+   "forks": 10652,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2025-08-31T20:50:03Z",
@@ -3013,40 +2962,14 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 176
-  },
-  {
-   "name": "godotengine/godot",
-   "desc": "Godot Engine – Multi-platform 2D and 3D game engine",
-   "url": "https://github.com/godotengine/godot",
-   "homepage": "https://godotengine.org",
-   "stars": 121592,
-   "forks": 27814,
-   "lang": "C++",
-   "license": "MIT",
-   "created": "2014-01-04T16:05:36Z",
-   "pushed": "2026-12-03T21:53:22Z",
-   "topics": [
-    "game-development",
-    "game-engine",
-    "gamedev",
-    "godot",
-    "godotengine",
-    "multi-platform",
-    "open-source"
-   ],
-   "groups": [
-    "games"
-   ],
-   "category": "Games",
-   "stars7d": 33
+   "stars7d": 157
   },
   {
    "name": "sherlock-project/sherlock",
    "desc": "Hunt down social media accounts by username across social networks",
    "url": "https://github.com/sherlock-project/sherlock",
    "homepage": "https://sherlockproject.xyz",
-   "stars": 121573,
+   "stars": 121670,
    "forks": 13769,
    "lang": "Python",
    "license": "MIT",
@@ -3067,14 +2990,40 @@
     "security"
    ],
    "category": "CLI",
-   "stars7d": 274
+   "stars7d": 271
+  },
+  {
+   "name": "godotengine/godot",
+   "desc": "Godot Engine – Multi-platform 2D and 3D game engine",
+   "url": "https://github.com/godotengine/godot",
+   "homepage": "https://godotengine.org",
+   "stars": 121627,
+   "forks": 27820,
+   "lang": "C++",
+   "license": "MIT",
+   "created": "2014-01-04T16:05:36Z",
+   "pushed": "2026-12-03T21:53:22Z",
+   "topics": [
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "godot",
+    "godotengine",
+    "multi-platform",
+    "open-source"
+   ],
+   "groups": [
+    "games"
+   ],
+   "category": "Games",
+   "stars7d": 75
   },
   {
    "name": "immich-app/immich",
    "desc": "High performance self-hosted photo and video management solution.",
    "url": "https://github.com/immich-app/immich",
    "homepage": "https://immich.app",
-   "stars": 120983,
+   "stars": 121012,
    "forks": 7790,
    "lang": "TypeScript",
    "license": "AGPL-3.0",
@@ -3095,19 +3044,19 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 87
+   "stars7d": 57
   },
   {
    "name": "mrdoob/three.js",
    "desc": "JavaScript 3D Library.",
    "url": "https://github.com/mrdoob/three.js",
    "homepage": "https://threejs.org/",
-   "stars": 120476,
+   "stars": 120528,
    "forks": 37180,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2010-03-23T18:58:01Z",
-   "pushed": "2026-12-06T09:55:52Z",
+   "pushed": "2026-12-06T20:40:56Z",
    "topics": [
     "3d",
     "augmented-reality",
@@ -3122,19 +3071,19 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 54
+   "stars7d": 118
   },
   {
    "name": "paperclipai/paperclip",
    "desc": "The open-source app everyone uses to manage agents at work",
    "url": "https://github.com/paperclipai/paperclip",
    "homepage": "https://paperclip.ing",
-   "stars": 119940,
-   "forks": 20006,
+   "stars": 120026,
+   "forks": 20018,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-03-02T15:01:51Z",
-   "pushed": "2026-12-06T15:48:57Z",
+   "pushed": "2026-12-07T02:55:44Z",
    "topics": [
     "acpx",
     "agent-orchestration",
@@ -3151,15 +3100,15 @@
     "llm"
    ],
    "category": "Agents",
-   "stars7d": 56
+   "stars7d": 83
   },
   {
    "name": "justjavac/free-programming-books-zh_CN",
    "desc": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
    "url": "https://github.com/justjavac/free-programming-books-zh_CN",
    "homepage": "http://weibo.com/justjavac",
-   "stars": 119769,
-   "forks": 28224,
+   "stars": 119772,
+   "forks": 28225,
    "lang": null,
    "license": "GPL-3.0",
    "created": "2013-11-04T01:59:19Z",
@@ -3178,15 +3127,15 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 80
+   "stars7d": 83
   },
   {
    "name": "Panniantong/Agent-Reach",
    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "url": "https://github.com/Panniantong/Agent-Reach",
    "homepage": null,
-   "stars": 117607,
-   "forks": 10636,
+   "stars": 117692,
+   "forks": 10648,
    "lang": "Python",
    "license": "MIT",
    "created": "2026-02-24T02:10:24Z",
@@ -3210,19 +3159,19 @@
     "cursor"
    ],
    "category": "Agents",
-   "stars7d": 83
+   "stars7d": 172
   },
   {
    "name": "supabase/supabase",
    "desc": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
    "url": "https://github.com/supabase/supabase",
    "homepage": "https://supabase.com",
-   "stars": 115929,
-   "forks": 15140,
+   "stars": 115947,
+   "forks": 15141,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2019-10-12T05:56:49Z",
-   "pushed": "2026-12-06T16:03:56Z",
+   "pushed": "2026-12-07T03:58:55Z",
    "topics": [
     "ai",
     "alternative",
@@ -3238,15 +3187,15 @@
     "data"
    ],
    "category": "Sites",
-   "stars7d": 20
+   "stars7d": 44
   },
   {
    "name": "openai/whisper",
    "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
    "url": "https://github.com/openai/whisper",
    "homepage": null,
-   "stars": 114334,
-   "forks": 13843,
+   "stars": 114362,
+   "forks": 13844,
    "lang": "Python",
    "license": "MIT",
    "created": "2022-09-16T20:02:54Z",
@@ -3254,15 +3203,15 @@
    "topics": [],
    "groups": [],
    "category": "Other",
-   "stars7d": 252
+   "stars7d": 258
   },
   {
    "name": "d3/d3",
    "desc": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
    "url": "https://github.com/d3/d3",
    "homepage": "https://d3js.org",
-   "stars": 114074,
-   "forks": 22655,
+   "stars": 114081,
+   "forks": 22652,
    "lang": "Shell",
    "license": "ISC",
    "created": "2010-09-27T17:22:42Z",
@@ -3284,7 +3233,7 @@
    "desc": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
    "url": "https://github.com/tauri-apps/tauri",
    "homepage": "https://tauri.app",
-   "stars": 113634,
+   "stars": 113654,
    "forks": 4270,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -3306,19 +3255,19 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 173
+   "stars7d": 179
   },
   {
    "name": "microsoft/TypeScript",
    "desc": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
    "url": "https://github.com/microsoft/TypeScript",
    "homepage": "https://www.typescriptlang.org",
-   "stars": 112008,
-   "forks": 14533,
+   "stars": 112012,
+   "forks": 14532,
    "lang": "Go",
    "license": "Apache-2.0",
    "created": "2014-06-17T15:28:39Z",
-   "pushed": "2026-12-05T04:51:08Z",
+   "pushed": "2026-12-07T00:53:12Z",
    "topics": [
     "javascript",
     "language",
@@ -3327,19 +3276,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 3
+   "stars7d": 9
   },
   {
    "name": "nexu-io/open-design",
    "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
    "url": "https://github.com/nexu-io/open-design",
    "homepage": "https://open-design.ai",
-   "stars": 111292,
-   "forks": 12535,
+   "stars": 111331,
+   "forks": 12540,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2026-04-28T04:25:20Z",
-   "pushed": "2026-12-06T18:04:42Z",
+   "pushed": "2026-12-07T03:55:46Z",
    "topics": [
     "agent-skills",
     "ai-design",
@@ -3359,15 +3308,15 @@
     "cursor"
    ],
    "category": "Agents",
-   "stars7d": 148
+   "stars7d": 116
   },
   {
    "name": "fatedier/frp",
    "desc": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
    "url": "https://github.com/fatedier/frp",
    "homepage": null,
-   "stars": 111054,
-   "forks": 15349,
+   "stars": 111060,
+   "forks": 15352,
    "lang": "Go",
    "license": "Apache-2.0",
    "created": "2015-12-21T15:24:59Z",
@@ -3384,19 +3333,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 156
+   "stars7d": 159
   },
   {
    "name": "google-gemini/gemini-cli",
    "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
    "url": "https://github.com/google-gemini/gemini-cli",
    "homepage": "https://geminicli.com",
-   "stars": 109695,
-   "forks": 15094,
+   "stars": 109711,
+   "forks": 15100,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2025-04-17T17:04:31Z",
-   "pushed": "2026-12-06T01:17:42Z",
+   "pushed": "2026-12-07T01:17:51Z",
    "topics": [
     "ai",
     "ai-agents",
@@ -3415,15 +3364,15 @@
     "mcp"
    ],
    "category": "Agents",
-   "stars7d": 97
+   "stars7d": 76
   },
   {
    "name": "rasbt/LLMs-from-scratch",
    "desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
    "url": "https://github.com/rasbt/LLMs-from-scratch",
    "homepage": "https://amzn.to/4fqvn0D",
-   "stars": 109633,
-   "forks": 16937,
+   "stars": 109647,
+   "forks": 16942,
    "lang": "Jupyter Notebook",
    "license": "NOASSERTION",
    "created": "2023-07-23T18:15:57Z",
@@ -3442,19 +3391,19 @@
     "llm"
    ],
    "category": "Other",
-   "stars7d": 231
+   "stars7d": 229
   },
   {
    "name": "axios/axios",
    "desc": "Promise based HTTP client for the browser and node.js",
    "url": "https://github.com/axios/axios",
    "homepage": "https://axios-http.com",
-   "stars": 109564,
-   "forks": 12380,
+   "stars": 109569,
+   "forks": 12424,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2014-08-18T22:30:27Z",
-   "pushed": "2026-12-04T11:22:37Z",
+   "pushed": "2026-12-07T00:43:39Z",
    "topics": [
     "hacktoberfest",
     "http-client",
@@ -3464,15 +3413,15 @@
    ],
    "groups": [],
    "category": "Apps",
-   "stars7d": 18
+   "stars7d": 35
   },
   {
    "name": "denoland/deno",
    "desc": "A modern runtime for JavaScript and TypeScript.",
    "url": "https://github.com/denoland/deno",
    "homepage": "https://deno.com",
-   "stars": 109129,
-   "forks": 6809,
+   "stars": 109141,
+   "forks": 6806,
    "lang": "Rust",
    "license": "MIT",
    "created": "2018-05-15T01:34:26Z",
@@ -3485,19 +3434,19 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 13
+   "stars7d": 26
   },
   {
    "name": "D4Vinci/Scrapling",
    "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
    "url": "https://github.com/D4Vinci/Scrapling",
    "homepage": "https://scrapling.readthedocs.io/en/latest/",
-   "stars": 108280,
-   "forks": 11408,
+   "stars": 108331,
+   "forks": 11413,
    "lang": "Python",
    "license": "BSD-3-Clause",
    "created": "2024-10-13T20:29:53Z",
-   "pushed": "2026-12-05T19:28:00Z",
+   "pushed": "2026-12-06T21:39:36Z",
    "topics": [
     "ai",
     "ai-scraping",
@@ -3514,19 +3463,19 @@
     "data"
    ],
    "category": "Agents",
-   "stars7d": 167
+   "stars7d": 171
   },
   {
    "name": "ruvnet/RuView",
    "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
    "url": "https://github.com/ruvnet/RuView",
    "homepage": "https://cognitum.one",
-   "stars": 106297,
-   "forks": 13889,
+   "stars": 106341,
+   "forks": 13896,
    "lang": "Rust",
    "license": "MIT",
    "created": "2025-06-07T04:32:30Z",
-   "pushed": "2026-12-06T18:10:44Z",
+   "pushed": "2026-12-07T00:26:32Z",
    "topics": [
     "claude",
     "claude-code",
@@ -3543,19 +3492,19 @@
     "mcp"
    ],
    "category": "Agents",
-   "stars7d": 225
+   "stars7d": 220
   },
   {
    "name": "pytorch/pytorch",
    "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
    "url": "https://github.com/pytorch/pytorch",
    "homepage": "https://pytorch.org",
-   "stars": 106019,
-   "forks": 30708,
+   "stars": 106032,
+   "forks": 30706,
    "lang": "Python",
    "license": "NOASSERTION",
    "created": "2016-08-13T05:26:41Z",
-   "pushed": "2026-12-06T18:42:14Z",
+   "pushed": "2026-12-07T04:05:53Z",
    "topics": [
     "autograd",
     "deep-learning",
@@ -3570,14 +3519,14 @@
     "llm"
    ],
    "category": "Other",
-   "stars7d": 8
+   "stars7d": 0
   },
   {
    "name": "microsoft/terminal",
    "desc": "The new Windows Terminal and the original Windows console host, all in the same place!",
    "url": "https://github.com/microsoft/terminal",
    "homepage": null,
-   "stars": 105600,
+   "stars": 105602,
    "forks": 9771,
    "lang": "C++",
    "license": "MIT",
@@ -3598,14 +3547,14 @@
     "apps"
    ],
    "category": "CLI",
-   "stars7d": 28
+   "stars7d": 31
   },
   {
    "name": "fastapi/fastapi",
    "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
    "url": "https://github.com/fastapi/fastapi",
    "homepage": "https://fastapi.tiangolo.com/",
-   "stars": 105293,
+   "stars": 105323,
    "forks": 10417,
    "lang": "Python",
    "license": "MIT",
@@ -3625,37 +3574,15 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 138
-  },
-  {
-   "name": "Anduin2017/HowToCook",
-   "desc": "Programmer's guide about how to cook at home.",
-   "url": "https://github.com/Anduin2017/HowToCook",
-   "homepage": "https://howtocook.aiursoft.com",
-   "stars": 104594,
-   "forks": 11244,
-   "lang": null,
-   "license": "Unlicense",
-   "created": "2020-02-29T10:43:49Z",
-   "pushed": "2026-11-17T15:15:21Z",
-   "topics": [
-    "chinese",
-    "cookbook",
-    "cooking",
-    "dishes",
-    "recipes"
-   ],
-   "groups": [],
-   "category": "Other",
-   "stars7d": 96
+   "stars7d": 161
   },
   {
    "name": "tt-a1i/archify",
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "url": "https://github.com/tt-a1i/archify",
    "homepage": "https://archify.si",
-   "stars": 104394,
-   "forks": 7159,
+   "stars": 104649,
+   "forks": 7172,
    "lang": "JavaScript",
    "license": "Apache-2.0",
    "created": "2026-04-15T05:27:37Z",
@@ -3678,19 +3605,41 @@
     "codex"
    ],
    "category": "Agents",
-   "stars7d": 181
+   "stars7d": 58
+  },
+  {
+   "name": "Anduin2017/HowToCook",
+   "desc": "Programmer's guide about how to cook at home.",
+   "url": "https://github.com/Anduin2017/HowToCook",
+   "homepage": "https://howtocook.aiursoft.com",
+   "stars": 104599,
+   "forks": 11243,
+   "lang": null,
+   "license": "Unlicense",
+   "created": "2020-02-29T10:43:49Z",
+   "pushed": "2026-11-17T15:15:21Z",
+   "topics": [
+    "chinese",
+    "cookbook",
+    "cooking",
+    "dishes",
+    "recipes"
+   ],
+   "groups": [],
+   "category": "Other",
+   "stars7d": 96
   },
   {
    "name": "neovim/neovim",
    "desc": "Vim-fork focused on extensibility and usability",
    "url": "https://github.com/neovim/neovim",
    "homepage": "https://neovim.io",
-   "stars": 104315,
+   "stars": 104347,
    "forks": 7354,
    "lang": "Vim Script",
    "license": "NOASSERTION",
    "created": "2014-01-31T13:39:22Z",
-   "pushed": "2026-12-06T13:19:18Z",
+   "pushed": "2026-12-07T03:19:08Z",
    "topics": [
     "api",
     "c",
@@ -3704,15 +3653,15 @@
     "devtools"
    ],
    "category": "Extensions",
-   "stars7d": 58
+   "stars7d": 118
   },
   {
    "name": "react/create-react-app",
    "desc": "Set up a modern web app by running one command.",
    "url": "https://github.com/react/create-react-app",
    "homepage": "https://create-react-app.dev/",
-   "stars": 103199,
-   "forks": 26796,
+   "stars": 103198,
+   "forks": 26792,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2016-07-17T14:55:11Z",
@@ -3733,8 +3682,8 @@
    "desc": "An open-source cross-platform alternative to AirDrop",
    "url": "https://github.com/localsend/localsend",
    "homepage": "https://localsend.org",
-   "stars": 102516,
-   "forks": 5957,
+   "stars": 102562,
+   "forks": 5960,
    "lang": "Dart",
    "license": "Apache-2.0",
    "created": "2022-12-16T00:46:07Z",
@@ -3747,15 +3696,15 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 163
+   "stars7d": 224
   },
   {
    "name": "NationalSecurityAgency/ghidra",
    "desc": "Ghidra is a software reverse engineering (SRE) framework",
    "url": "https://github.com/NationalSecurityAgency/ghidra",
    "homepage": null,
-   "stars": 102307,
-   "forks": 11673,
+   "stars": 102354,
+   "forks": 11681,
    "lang": "Java",
    "license": "Apache-2.0",
    "created": "2019-03-01T03:27:48Z",
@@ -3767,15 +3716,15 @@
    ],
    "groups": [],
    "category": "DevTools",
-   "stars7d": 207
+   "stars7d": 223
   },
   {
    "name": "microsoft/playwright",
    "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
    "url": "https://github.com/microsoft/playwright",
    "homepage": "https://playwright.dev",
-   "stars": 101956,
-   "forks": 7093,
+   "stars": 101976,
+   "forks": 7097,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2019-11-15T18:32:42Z",
@@ -3796,15 +3745,15 @@
     "apps"
    ],
    "category": "DevTools",
-   "stars7d": 172
+   "stars7d": 186
   },
   {
    "name": "angular/angular",
    "desc": "Deliver web apps with confidence 🚀",
    "url": "https://github.com/angular/angular",
    "homepage": "https://angular.dev",
-   "stars": 101758,
-   "forks": 28061,
+   "stars": 101783,
+   "forks": 28057,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2014-09-18T16:12:01Z",
@@ -3823,7 +3772,7 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 71
+   "stars7d": 92
   },
   {
    "name": "ant-design/ant-design",
@@ -3831,11 +3780,11 @@
    "url": "https://github.com/ant-design/ant-design",
    "homepage": "https://ant.design",
    "stars": 100505,
-   "forks": 54602,
+   "forks": 54600,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2015-04-24T15:37:24Z",
-   "pushed": "2026-12-06T10:53:55Z",
+   "pushed": "2026-12-07T03:45:09Z",
    "topics": [
     "ant-design",
     "antd",
@@ -3850,15 +3799,15 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 36
+   "stars7d": 22
   },
   {
    "name": "OpenCut-app/OpenCut",
    "desc": "The open-source CapCut alternative",
    "url": "https://github.com/OpenCut-app/OpenCut",
    "homepage": "https://opencut.app",
-   "stars": 99970,
-   "forks": 10031,
+   "stars": 99987,
+   "forks": 10035,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2025-06-22T08:02:17Z",
@@ -3870,14 +3819,14 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 252
+   "stars7d": 249
   },
   {
    "name": "mui/material-ui",
    "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
    "url": "https://github.com/mui/material-ui",
    "homepage": "https://mui.com/material-ui/",
-   "stars": 99460,
+   "stars": 99459,
    "forks": 32450,
    "lang": "JavaScript",
    "license": "MIT",
@@ -3894,14 +3843,14 @@
     "web"
    ],
    "category": "DevTools",
-   "stars7d": 25
+   "stars7d": 24
   },
   {
    "name": "hacksider/Deep-Live-Cam",
    "desc": "real time face swap and one-click video deepfake with only a single image",
    "url": "https://github.com/hacksider/Deep-Live-Cam",
    "homepage": "https://deeplivecam.net/",
-   "stars": 99333,
+   "stars": 99338,
    "forks": 14546,
    "lang": "Python",
    "license": "AGPL-3.0",
@@ -3921,15 +3870,15 @@
     "llm"
    ],
    "category": "Other",
-   "stars7d": 229
+   "stars7d": 227
   },
   {
    "name": "tailwindlabs/tailwindcss",
    "desc": "A utility-first CSS framework for rapid UI development.",
    "url": "https://github.com/tailwindlabs/tailwindcss",
    "homepage": "https://tailwindcss.com/",
-   "stars": 99160,
-   "forks": 6353,
+   "stars": 99185,
+   "forks": 6352,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2017-10-06T14:59:14Z",
@@ -3948,14 +3897,14 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 207
+   "stars7d": 210
   },
   {
    "name": "florinpop17/app-ideas",
    "desc": "A Collection of application ideas which can be used to improve your coding skills.",
    "url": "https://github.com/florinpop17/app-ideas",
    "homepage": "https://CodeRabbit.ai/?ref=app-ideas",
-   "stars": 98849,
+   "stars": 98855,
    "forks": 10673,
    "lang": null,
    "license": "MIT",
@@ -3975,19 +3924,19 @@
     "web"
    ],
    "category": "Apps",
-   "stars7d": 99
+   "stars7d": 104
   },
   {
    "name": "vllm-project/vllm",
    "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
    "url": "https://github.com/vllm-project/vllm",
    "homepage": "https://vllm.ai",
-   "stars": 98325,
-   "forks": 25793,
+   "stars": 98348,
+   "forks": 25801,
    "lang": "Python",
    "license": "Apache-2.0",
    "created": "2023-02-09T11:23:20Z",
-   "pushed": "2026-12-06T17:41:16Z",
+   "pushed": "2026-12-07T04:05:18Z",
    "topics": [
     "amd",
     "blackwell",
@@ -4002,19 +3951,19 @@
     "llm"
    ],
    "category": "Other",
-   "stars7d": 7
+   "stars7d": 12
   },
   {
    "name": "Stirling-Tools/Stirling-PDF",
    "desc": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
    "homepage": "https://stirling.com",
-   "stars": 98243,
+   "stars": 98265,
    "forks": 9357,
    "lang": "TypeScript",
    "license": "NOASSERTION",
    "created": "2023-01-27T18:22:42Z",
-   "pushed": "2026-12-06T11:26:41Z",
+   "pushed": "2026-12-07T03:17:52Z",
    "topics": [
     "docker",
     "hacktoberfest",
@@ -4027,14 +3976,14 @@
    ],
    "groups": [],
    "category": "Sites",
-   "stars7d": 64
+   "stars7d": 52
   },
   {
    "name": "nvbn/thefuck",
    "desc": "Magnificent app which corrects your previous console command.",
    "url": "https://github.com/nvbn/thefuck",
    "homepage": null,
-   "stars": 98016,
+   "stars": 98014,
    "forks": 3972,
    "lang": "Python",
    "license": "MIT",
@@ -4048,15 +3997,15 @@
     "cli"
    ],
    "category": "Apps",
-   "stars7d": 61
+   "stars7d": 47
   },
   {
    "name": "3b1b/manim",
    "desc": "Animation engine for explanatory math videos",
    "url": "https://github.com/3b1b/manim",
    "homepage": null,
-   "stars": 97390,
-   "forks": 7987,
+   "stars": 97413,
+   "forks": 7990,
    "lang": "Python",
    "license": "MIT",
    "created": "2015-03-22T18:50:58Z",
@@ -4076,12 +4025,12 @@
    "desc": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
    "url": "https://github.com/oven-sh/bun",
    "homepage": "https://bun.com",
-   "stars": 97287,
-   "forks": 5243,
+   "stars": 97320,
+   "forks": 5245,
    "lang": "Rust",
    "license": "NOASSERTION",
    "created": "2021-04-14T00:48:17Z",
-   "pushed": "2026-12-06T19:00:51Z",
+   "pushed": "2026-12-07T03:59:49Z",
    "topics": [
     "bun",
     "bundler",
@@ -4096,19 +4045,19 @@
     "web"
    ],
    "category": "Other",
-   "stars7d": 23
+   "stars7d": 29
   },
   {
    "name": "microsoft/Web-Dev-For-Beginners",
    "desc": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
    "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
    "homepage": null,
-   "stars": 97250,
-   "forks": 16209,
+   "stars": 97255,
+   "forks": 16217,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2020-11-10T02:44:00Z",
-   "pushed": "2026-12-05T20:14:48Z",
+   "pushed": "2026-12-07T03:54:24Z",
    "topics": [
     "css",
     "curriculum",
@@ -4123,19 +4072,19 @@
     "web"
    ],
    "category": "Sites",
-   "stars7d": 54
+   "stars7d": 90
   },
   {
    "name": "heygen-com/hyperframes",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "url": "https://github.com/heygen-com/hyperframes",
    "homepage": "https://hyperframes.studio",
-   "stars": 96608,
-   "forks": 9187,
+   "stars": 96749,
+   "forks": 9209,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2026-03-10T01:51:06Z",
-   "pushed": "2026-12-06T18:58:39Z",
+   "pushed": "2026-12-07T04:02:09Z",
    "topics": [
     "agent-skills",
     "ai",
@@ -4153,15 +4102,15 @@
     "claude"
    ],
    "category": "Agents",
-   "stars7d": 45
+   "stars7d": 85
   },
   {
    "name": "zed-industries/zed",
    "desc": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
    "url": "https://github.com/zed-industries/zed",
    "homepage": "https://zed.dev",
-   "stars": 96460,
-   "forks": 12025,
+   "stars": 96475,
+   "forks": 12030,
    "lang": "Rust",
    "license": "NOASSERTION",
    "created": "2021-02-20T03:01:06Z",
@@ -4174,15 +4123,15 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 13
+   "stars7d": 15
   },
   {
    "name": "nvm-sh/nvm",
    "desc": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
    "url": "https://github.com/nvm-sh/nvm",
    "homepage": null,
-   "stars": 96411,
-   "forks": 10717,
+   "stars": 96425,
+   "forks": 10716,
    "lang": "Shell",
    "license": "MIT",
    "created": "2010-04-15T17:47:47Z",
@@ -4199,15 +4148,15 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 164
+   "stars7d": 173
   },
   {
    "name": "odysseus-dev/odysseus",
    "desc": "Self-hosted AI workspace.",
    "url": "https://github.com/odysseus-dev/odysseus",
    "homepage": "https://odysseus-dev.github.io/odysseus",
-   "stars": 96171,
-   "forks": 2085,
+   "stars": 96174,
+   "forks": 2087,
    "lang": "Python",
    "license": "AGPL-3.0",
    "created": "2026-05-31T14:05:51Z",
@@ -4215,15 +4164,15 @@
    "topics": [],
    "groups": [],
    "category": "Other",
-   "stars7d": 64
+   "stars7d": 63
   },
   {
    "name": "puppeteer/puppeteer",
    "desc": "JavaScript API for Chrome and Firefox",
    "url": "https://github.com/puppeteer/puppeteer",
    "homepage": "https://pptr.dev",
-   "stars": 95947,
-   "forks": 9612,
+   "stars": 95944,
+   "forks": 9611,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2017-05-09T22:16:13Z",
@@ -4243,15 +4192,15 @@
     "devtools"
    ],
    "category": "DevTools",
-   "stars7d": 44
+   "stars7d": 43
   },
   {
    "name": "Egonex-AI/Understand-Anything",
    "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
    "url": "https://github.com/Egonex-AI/Understand-Anything",
    "homepage": "https://understand-anything.com/",
-   "stars": 95628,
-   "forks": 8140,
+   "stars": 95681,
+   "forks": 8141,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-03-15T02:30:51Z",
@@ -4277,16 +4226,45 @@
    "stars7d": 278
   },
   {
+   "name": "Ebony-Vinyl/dsh-our-free-model",
+   "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "homepage": null,
+   "stars": 95357,
+   "forks": 2725,
+   "lang": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-09-24T16:17:19Z",
+   "pushed": "2026-12-06T11:58:33Z",
+   "topics": [
+    "ai-agents",
+    "deepseek",
+    "deepseek-harness",
+    "developer-tools",
+    "dsh",
+    "dsh-plugin",
+    "free-model",
+    "llm"
+   ],
+   "groups": [
+    "agents",
+    "llm",
+    "devtools"
+   ],
+   "category": "Agents",
+   "stars7d": 262
+  },
+  {
    "name": "louislam/uptime-kuma",
    "desc": "A fancy self-hosted monitoring tool",
    "url": "https://github.com/louislam/uptime-kuma",
    "homepage": "https://uptime.kuma.pet",
-   "stars": 95264,
-   "forks": 8931,
+   "stars": 95277,
+   "forks": 8933,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2021-07-03T01:02:42Z",
-   "pushed": "2026-12-06T00:04:49Z",
+   "pushed": "2026-12-07T00:04:44Z",
    "topics": [
     "docker",
     "monitor",
@@ -4301,15 +4279,15 @@
     "apps"
    ],
    "category": "Apps",
-   "stars7d": 77
+   "stars7d": 116
   },
   {
    "name": "Gathin23/cleanyourtv",
    "desc": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
    "url": "https://github.com/Gathin23/cleanyourtv",
    "homepage": "https://cleanyour.tv",
-   "stars": 63487,
-   "forks": 8426,
+   "stars": 63571,
+   "forks": 8434,
    "lang": "Python",
    "license": "NOASSERTION",
    "created": "2026-10-17T08:12:35Z",
@@ -4329,15 +4307,15 @@
     "claude"
    ],
    "category": "Apps",
-   "stars7d": 76
+   "stars7d": 119
   },
   {
    "name": "storytold/craft-anything",
    "desc": "Craft Anything: understand how any software works, and craft your own.",
    "url": "https://github.com/storytold/craft-anything",
    "homepage": null,
-   "stars": 49513,
-   "forks": 9799,
+   "stars": 49655,
+   "forks": 9826,
    "lang": "Rust",
    "license": "Apache-2.0",
    "created": "2026-10-31T14:50:00Z",
@@ -4345,19 +4323,19 @@
    "topics": [],
    "groups": [],
    "category": "Other",
-   "stars7d": 98
+   "stars7d": 127
   },
   {
    "name": "ccch1mneyyy/dsh-Go",
    "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
    "homepage": null,
-   "stars": 39561,
-   "forks": 1893,
+   "stars": 39725,
+   "forks": 1896,
    "lang": "Dart",
    "license": "AGPL-3.0",
    "created": "2026-10-25T08:09:52Z",
-   "pushed": "2026-12-06T19:06:17Z",
+   "pushed": "2026-12-07T04:05:48Z",
    "topics": [
     "ai-agent",
     "android",
@@ -4375,19 +4353,19 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 55
+   "stars7d": 101
   },
   {
    "name": "BaaRai/ARTEX",
    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "url": "https://github.com/BaaRai/ARTEX",
    "homepage": null,
-   "stars": 33320,
-   "forks": 11993,
+   "stars": 33545,
+   "forks": 12080,
    "lang": "Go",
    "license": "AGPL-3.0",
    "created": "2026-10-08T21:14:39Z",
-   "pushed": "2026-12-06T18:18:10Z",
+   "pushed": "2026-12-07T01:19:50Z",
    "topics": [
     "ai",
     "ai-agents",
@@ -4403,15 +4381,15 @@
     "agents"
    ],
    "category": "Agents",
-   "stars7d": 88
+   "stars7d": 151
   },
   {
    "name": "wheresryan22/anatomy",
    "desc": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
    "url": "https://github.com/wheresryan22/anatomy",
    "homepage": "https://skills.wheresryan.sh/anatomy",
-   "stars": 30614,
-   "forks": 2631,
+   "stars": 30655,
+   "forks": 2635,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2026-10-08T10:12:49Z",
@@ -4427,15 +4405,15 @@
     "skills"
    ],
    "category": "Agents",
-   "stars7d": 260
+   "stars7d": 262
   },
   {
    "name": "deepseek-ai/DeepInfer",
    "desc": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
    "url": "https://github.com/deepseek-ai/DeepInfer",
    "homepage": null,
-   "stars": 27829,
-   "forks": 3441,
+   "stars": 27845,
+   "forks": 3443,
    "lang": "Python",
    "license": "Apache-2.0",
    "created": "2026-10-16T07:47:23Z",
@@ -4450,8 +4428,8 @@
    "desc": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
    "url": "https://github.com/heydamir/unslop",
    "homepage": null,
-   "stars": 26873,
-   "forks": 1754,
+   "stars": 27019,
+   "forks": 1765,
    "lang": "JavaScript",
    "license": "CC-BY-4.0",
    "created": "2026-10-29T15:41:21Z",
@@ -4466,8 +4444,8 @@
    "desc": "Towards a More Autonomous Agent System",
    "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
    "homepage": null,
-   "stars": 25220,
-   "forks": 3197,
+   "stars": 25239,
+   "forks": 3201,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-10-31T09:32:46Z",
@@ -4475,19 +4453,19 @@
    "topics": [],
    "groups": [],
    "category": "Agents",
-   "stars7d": 83
+   "stars7d": 166
   },
   {
    "name": "anefzaoui/misterdownloadmanager",
    "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "homepage": "https://misterdownloadmanager.com",
-   "stars": 21892,
-   "forks": 1876,
+   "stars": 21974,
+   "forks": 1882,
    "lang": "Rust",
    "license": "GPL-3.0",
    "created": "2026-10-29T01:25:19Z",
-   "pushed": "2026-12-06T18:18:11Z",
+   "pushed": "2026-12-07T04:02:56Z",
    "topics": [
     "bittorrent-client",
     "debrid",
@@ -4500,15 +4478,31 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 131
+   "stars7d": 91
+  },
+  {
+   "name": "anomalyco/rune",
+   "desc": "Rune: Native UI framework",
+   "url": "https://github.com/anomalyco/rune",
+   "homepage": null,
+   "stars": 9747,
+   "forks": 462,
+   "lang": "Rust",
+   "license": "MIT",
+   "created": "2026-10-22T05:51:40Z",
+   "pushed": "2026-12-07T03:58:20Z",
+   "topics": [],
+   "groups": [],
+   "category": "DevTools",
+   "stars7d": 6
   },
   {
    "name": "haydenschmitty/floorplan",
    "desc": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
    "url": "https://github.com/haydenschmitty/floorplan",
    "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
-   "stars": 7687,
-   "forks": 712,
+   "stars": 7697,
+   "forks": 715,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2026-10-27T12:03:01Z",
@@ -4530,19 +4524,19 @@
     "codex"
    ],
    "category": "Extensions",
-   "stars7d": 268
+   "stars7d": 265
   },
   {
    "name": "nexu-io/opengame",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "url": "https://github.com/nexu-io/opengame",
    "homepage": null,
-   "stars": 5797,
-   "forks": 886,
+   "stars": 5868,
+   "forks": 897,
    "lang": "TypeScript",
    "license": "Apache-2.0",
    "created": "2026-11-25T10:35:45Z",
-   "pushed": "2026-12-06T15:22:47Z",
+   "pushed": "2026-12-07T04:05:23Z",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -4563,15 +4557,15 @@
     "codex"
    ],
    "category": "Agents",
-   "stars7d": 159
+   "stars7d": 128
   },
   {
    "name": "erkamyaman/unslop-anything",
    "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
    "url": "https://github.com/erkamyaman/unslop-anything",
    "homepage": "https://www.npmjs.com/package/unslop-anything",
-   "stars": 3165,
-   "forks": 281,
+   "stars": 3208,
+   "forks": 285,
    "lang": "JavaScript",
    "license": "MIT",
    "created": "2026-11-09T19:42:33Z",
@@ -4593,45 +4587,15 @@
     "claude"
    ],
    "category": "Agents",
-   "stars7d": 23
-  },
-  {
-   "name": "qianyiai/KuroCat",
-   "desc": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
-   "url": "https://github.com/qianyiai/KuroCat",
-   "homepage": "https://kurocat.org",
-   "stars": 2992,
-   "forks": 384,
-   "lang": "TypeScript",
-   "license": "MIT",
-   "created": "2026-11-21T15:49:31Z",
-   "pushed": "2026-12-06T18:43:53Z",
-   "topics": [
-    "3d",
-    "ai-companion",
-    "android",
-    "bongo-cat",
-    "bongocat",
-    "claude-code",
-    "codex",
-    "cross-platform"
-   ],
-   "groups": [
-    "llm",
-    "apps",
-    "claude",
-    "codex"
-   ],
-   "category": "Agents",
-   "stars7d": 130
+   "stars7d": 58
   },
   {
    "name": "EricJujianZou/rederive",
    "desc": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
    "url": "https://github.com/EricJujianZou/rederive",
    "homepage": "https://ericzou.dev/rederive/",
-   "stars": 2301,
-   "forks": 114,
+   "stars": 2312,
+   "forks": 117,
    "lang": "Python",
    "license": "MIT",
    "created": "2026-10-19T03:05:36Z",
@@ -4654,19 +4618,19 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 287
+   "stars7d": 285
   },
   {
    "name": "jazzenchen/agent-hud-open",
    "desc": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
    "url": "https://github.com/jazzenchen/agent-hud-open",
    "homepage": "https://agenthud.app",
-   "stars": 1263,
+   "stars": 1266,
    "forks": 135,
    "lang": "Rust",
    "license": "Apache-2.0",
    "created": "2026-10-22T09:27:58Z",
-   "pushed": "2026-12-06T17:38:32Z",
+   "pushed": "2026-12-07T02:49:57Z",
    "topics": [
     "ai-agents",
     "antigravity",
@@ -4685,23 +4649,34 @@
     "cursor"
    ],
    "category": "Agents",
-   "stars7d": 145
+   "stars7d": 142
   },
   {
-   "name": "NebuSec/ArtexPot",
-   "desc": "Honeypots that hack the hacking agent back",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "homepage": null,
-   "stars": 1000,
-   "forks": 285,
-   "lang": "Python",
-   "license": "NOASSERTION",
-   "created": "2026-11-30T23:33:35Z",
-   "pushed": "2026-12-01T15:02:46Z",
-   "topics": [],
-   "groups": [],
-   "category": "Agents",
-   "stars7d": 248
+   "name": "kuraeow/ultratears",
+   "desc": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
+   "url": "https://github.com/kuraeow/ultratears",
+   "homepage": "https://x.com/kuraeow",
+   "stars": 998,
+   "forks": 57,
+   "lang": "C",
+   "license": "GPL-3.0",
+   "created": "2026-10-25T00:04:08Z",
+   "pushed": "2026-11-23T21:45:13Z",
+   "topics": [
+    "arm64",
+    "arm64-x86",
+    "game-port",
+    "native-port",
+    "proton",
+    "recomp",
+    "sd13",
+    "static-recompilation"
+   ],
+   "groups": [
+    "games"
+   ],
+   "category": "Games",
+   "stars7d": 22
   },
   {
    "name": "ngocanhnckh/renderlint",
@@ -4739,8 +4714,8 @@
    "desc": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
    "url": "https://github.com/scrolltide/ai-studio-skill",
    "homepage": "https://www.scrolltide.co",
-   "stars": 703,
-   "forks": 105,
+   "stars": 720,
+   "forks": 106,
    "lang": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-11-23T15:23:25Z",
@@ -4764,14 +4739,14 @@
     "devtools"
    ],
    "category": "Agents",
-   "stars7d": 256
+   "stars7d": 259
   },
   {
    "name": "op7418/guizang-game-skill",
    "desc": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.",
    "url": "https://github.com/op7418/guizang-game-skill",
    "homepage": "https://op7418.github.io/guizang-game-skill/",
-   "stars": 559,
+   "stars": 561,
    "forks": 88,
    "lang": "JavaScript",
    "license": "AGPL-3.0",
@@ -4833,7 +4808,7 @@
    "desc": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
    "url": "https://github.com/AlienTechSoftware/notecraft",
    "homepage": "https://notecraft.cloud/",
-   "stars": 280,
+   "stars": 283,
    "forks": 39,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -4853,19 +4828,19 @@
     "web"
    ],
    "category": "Other",
-   "stars7d": 6
+   "stars7d": 8
   },
   {
    "name": "SlopDotCash/vibestack",
    "desc": "Ship apps. Not slop.",
    "url": "https://github.com/SlopDotCash/vibestack",
    "homepage": "https://vibestack.fun",
-   "stars": 181,
+   "stars": 182,
    "forks": 111,
    "lang": "TypeScript",
    "license": "MIT",
    "created": "2026-11-12T23:28:11Z",
-   "pushed": "2026-12-06T19:05:53Z",
+   "pushed": "2026-12-07T01:38:37Z",
    "topics": [
     "formal-verification",
     "fullstack-development",
@@ -4880,7 +4855,7 @@
     "vibe"
    ],
    "category": "Other",
-   "stars7d": 12
+   "stars7d": 7
   },
   {
    "name": "CrommaAI/crommacode",
@@ -4912,7 +4887,7 @@
     "apps"
    ],
    "category": "Agents",
-   "stars7d": 13
+   "stars7d": 12
   },
   {
    "name": "AbdulrahmanMasoud/comprende",
@@ -4949,8 +4924,8 @@
    "desc": "MeowCode-可自由编辑架构的Agent",
    "url": "https://github.com/MuLiuSaMa/MeowCode",
    "homepage": "https://meowcode.cn",
-   "stars": 60,
-   "forks": 11,
+   "stars": 59,
+   "forks": 12,
    "lang": "TypeScript",
    "license": "GPL-3.0",
    "created": "2026-10-24T05:01:10Z",
@@ -4969,14 +4944,14 @@
     "vibe"
    ],
    "category": "Agents",
-   "stars7d": 21
+   "stars7d": 22
   },
   {
    "name": "Llesue/filehub",
    "desc": "Best self hosting http file server ever",
    "url": "https://github.com/Llesue/filehub",
    "homepage": "https://filehub.ihtom.com",
-   "stars": 37,
+   "stars": 42,
    "forks": 4,
    "lang": "Rust",
    "license": "MIT",
@@ -4994,7 +4969,7 @@
    ],
    "groups": [],
    "category": "Other",
-   "stars7d": 38
+   "stars7d": 43
   },
   {
    "name": "simone20a/Nook",
@@ -5498,36 +5473,6 @@
    "stars7d": 0
   },
   {
-   "name": "YujunZeng-Lulu/real-time-magic-portrait",
-   "desc": "A floating, talking magic portrait of someone you love — real-time digital human powered by Spatius.ai",
-   "url": "https://github.com/YujunZeng-Lulu/real-time-magic-portrait",
-   "homepage": null,
-   "stars": 3,
-   "forks": 0,
-   "lang": "JavaScript",
-   "license": "MIT",
-   "created": "2026-10-07T22:35:06Z",
-   "pushed": "2026-10-08T09:39:35Z",
-   "topics": [
-    "ai-avatar",
-    "ai-avatar-generator",
-    "ai-avatars",
-    "claude-code",
-    "digital-human",
-    "electron",
-    "harry-potter",
-    "livekit"
-   ],
-   "groups": [
-    "llm",
-    "devtools",
-    "claude",
-    "apps"
-   ],
-   "category": "DevTools",
-   "stars7d": 0
-  },
-  {
    "name": "Manel-Romero/miUPV",
    "desc": "CLI tool and Rust core library for Universitat Politècnica de València (UPV) services. 100% vibecoded with Antigravity.",
    "url": "https://github.com/Manel-Romero/miUPV",
@@ -5574,34 +5519,6 @@
     "devtools"
    ],
    "category": "Other",
-   "stars7d": 0
-  },
-  {
-   "name": "LocShadowVN/kestrel-browser",
-   "desc": "A security, lightweight browser by Rust with Servo Engine",
-   "url": "https://github.com/LocShadowVN/kestrel-browser",
-   "homepage": null,
-   "stars": 2,
-   "forks": 0,
-   "lang": "Rust",
-   "license": "GPL-3.0",
-   "created": "2026-10-08T02:40:51Z",
-   "pushed": "2026-11-16T04:12:34Z",
-   "topics": [
-    "adblock",
-    "adblocker",
-    "browser",
-    "lightweight",
-    "linux",
-    "linux-app",
-    "security",
-    "servo"
-   ],
-   "groups": [
-    "apps",
-    "security"
-   ],
-   "category": "Apps",
    "stars7d": 0
   },
   {
@@ -5766,7 +5683,7 @@
    "lang": "TypeScript",
    "license": "NOASSERTION",
    "created": "2026-11-12T18:46:24Z",
-   "pushed": "2026-12-05T16:22:11Z",
+   "pushed": "2026-12-07T02:27:07Z",
    "topics": [
     "anthropic-claude",
     "artificial-intelligence",
@@ -5849,7 +5766,7 @@
    "lang": "Python",
    "license": "MIT",
    "created": "2026-10-28T14:41:22Z",
-   "pushed": "2026-12-06T17:17:41Z",
+   "pushed": "2026-12-06T23:15:37Z",
    "topics": [
     "archlinux",
     "automation",
@@ -5918,160 +5835,214 @@
    "groups": [],
    "category": "Other",
    "stars7d": 0
+  },
+  {
+   "name": "xKrisSx/claude-aurora",
+   "desc": "claude desktop aurora theme",
+   "url": "https://github.com/xKrisSx/claude-aurora",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "lang": "JavaScript",
+   "license": "MIT",
+   "created": "2026-11-14T23:16:23Z",
+   "pushed": "2026-11-22T02:21:04Z",
+   "topics": [
+    "aurora",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-desktop",
+    "dark-theme",
+    "northern-lights",
+    "theme"
+   ],
+   "groups": [
+    "claude",
+    "devtools",
+    "apps"
+   ],
+   "category": "Extensions",
+   "stars7d": 0
+  },
+  {
+   "name": "z6sGD/ScriptCraft",
+   "desc": "A website that emulates JavaScript code execution in IFrame, etc.",
+   "url": "https://github.com/z6sGD/ScriptCraft",
+   "homepage": "https://z6sgd.github.io/ScriptCraft/",
+   "stars": 1,
+   "forks": 0,
+   "lang": "HTML",
+   "license": "MIT",
+   "created": "2026-10-27T12:44:24Z",
+   "pushed": "2026-11-04T14:09:29Z",
+   "topics": [
+    "bypassi",
+    "chromebook",
+    "chromebook-bypass",
+    "chromebook-exploit",
+    "chromebooks",
+    "exploit",
+    "ext-remover",
+    "javascript"
+   ],
+   "groups": [],
+   "category": "Sites",
+   "stars7d": 0
   }
  ],
  "boards": {
   "trending": [
    "EricJujianZou/rederive",
+   "Leonxlnx/taste-skill",
    "Egonex-AI/Understand-Anything",
    "heydamir/unslop",
-   "sherlock-project/sherlock",
-   "Leonxlnx/taste-skill",
    "obra/superpowers",
-   "haydenschmitty/floorplan",
+   "sherlock-project/sherlock",
+   "torvalds/linux",
    "nextlevelbuilder/ui-ux-pro-max-skill",
+   "haydenschmitty/floorplan",
+   "Ebony-Vinyl/dsh-our-free-model",
+   "wheresryan22/anatomy",
    "massgravel/Microsoft-Activation-Scripts",
    "3b1b/manim",
-   "wheresryan22/anatomy",
-   "harry0703/MoneyPrinterTurbo",
    "scrolltide/ai-studio-skill",
-   "mattpocock/skills",
    "openai/whisper",
-   "OpenCut-app/OpenCut",
-   "NebuSec/ArtexPot",
-   "msitarzewski/agency-agents",
+   "harry0703/MoneyPrinterTurbo",
+   "github/gitignore",
    "pbakaus/impeccable",
+   "msitarzewski/agency-agents",
+   "OpenCut-app/OpenCut",
+   "TauricResearch/TradingAgents",
    "deepseek-ai/DeepInfer",
+   "firecrawl/firecrawl",
    "rasbt/LLMs-from-scratch",
    "hacksider/Deep-Live-Cam",
-   "ruvnet/RuView",
-   "firecrawl/firecrawl",
-   "2dust/v2rayN",
-   "farion1231/cc-switch",
-   "NationalSecurityAgency/ghidra",
-   "tailwindlabs/tailwindcss",
-   "yt-dlp/yt-dlp",
-   "github/spec-kit",
-   "tt-a1i/archify",
-   "torvalds/linux",
-   "thedotmack/claude-mem",
-   "tauri-apps/tauri",
-   "microsoft/playwright",
-   "D4Vinci/Scrapling",
-   "TauricResearch/TradingAgents",
-   "nvm-sh/nvm",
    "localsend/localsend",
-   "earendil-works/pi",
-   "nexu-io/opengame",
-   "fatedier/frp",
-   "Graphify-Labs/graphify",
-   "nexu-io/open-design",
-   "jazzenchen/agent-hud-open",
+   "NationalSecurityAgency/ghidra",
+   "2dust/v2rayN",
+   "ruvnet/RuView",
    "clash-verge-rev/clash-verge-rev",
-   "Comfy-Org/ComfyUI",
-   "fastapi/fastapi",
-   "browser-use/browser-use",
-   "freeCodeCamp/freeCodeCamp",
-   "anefzaoui/misterdownloadmanager",
-   "qianyiai/KuroCat",
-   "debpalash/VoiceStudio",
-   "ultraworkers/claw-code",
-   "garrytan/gstack",
-   "florinpop17/app-ideas",
-   "storytold/craft-anything",
-   "shadcn-ui/ui",
-   "google-gemini/gemini-cli",
-   "Anduin2017/HowToCook",
-   "ytdl-org/youtube-dl",
-   "iptv-org/iptv",
-   "BaaRai/ARTEX",
-   "immich-app/immich",
-   "microsoft/markitdown",
-   "affaan-m/ECC",
+   "tailwindlabs/tailwindcss",
+   "Graphify-Labs/graphify",
+   "farion1231/cc-switch",
+   "microsoft/playwright",
+   "tauri-apps/tauri",
+   "nvm-sh/nvm",
    "Panniantong/Agent-Reach",
-   "deepseek-ai/dsh-superagent-prototype",
-   "vuejs/vue",
-   "AUTOMATIC1111/stable-diffusion-webui",
+   "D4Vinci/Scrapling",
    "addyosmani/agent-skills",
-   "justjavac/free-programming-books-zh_CN",
-   "Genymobile/scrcpy",
-   "louislam/uptime-kuma",
-   "langchain-ai/langchain",
-   "Gathin23/cleanyourtv",
+   "deepseek-ai/dsh-superagent-prototype",
+   "earendil-works/pi",
+   "fastapi/fastapi",
+   "fatedier/frp",
+   "thedotmack/claude-mem",
+   "BaaRai/ARTEX",
    "deepseek-ai/deepseek-harness",
-   "angular/angular",
+   "jazzenchen/agent-hud-open",
    "ohmyzsh/ohmyzsh",
-   "d3/d3",
-   "rustdesk/rustdesk",
-   "Stirling-Tools/Stirling-PDF",
-   "odysseus-dev/odysseus",
-   "996icu/996.ICU",
-   "ngocanhnckh/renderlint",
-   "morluto/rea",
-   "nvbn/thefuck",
-   "ggml-org/llama.cpp",
-   "neovim/neovim",
-   "paperclipai/paperclip",
-   "microsoft/PowerToys",
-   "ccch1mneyyy/dsh-Go",
-   "github/gitignore",
-   "mrdoob/three.js",
-   "microsoft/Web-Dev-For-Beginners",
-   "react/react",
+   "Comfy-Org/ComfyUI",
+   "nexu-io/opengame",
+   "storytold/craft-anything",
    "ollama/ollama",
-   "huggingface/transformers",
+   "Gathin23/cleanyourtv",
+   "mrdoob/three.js",
+   "neovim/neovim",
+   "ultraworkers/claw-code",
+   "rustdesk/rustdesk",
+   "nexu-io/open-design",
+   "louislam/uptime-kuma",
+   "browser-use/browser-use",
+   "github/spec-kit",
+   "shadcn-ui/ui",
+   "florinpop17/app-ideas",
+   "ccch1mneyyy/dsh-Go",
+   "Anduin2017/HowToCook",
+   "vuejs/vue",
+   "angular/angular",
+   "ytdl-org/youtube-dl",
+   "anefzaoui/misterdownloadmanager",
+   "microsoft/Web-Dev-For-Beginners",
+   "affaan-m/ECC",
+   "mattpocock/skills",
    "heygen-com/hyperframes",
-   "puppeteer/puppeteer",
-   "getify/You-Dont-Know-JS",
+   "Genymobile/scrcpy",
+   "paperclipai/paperclip",
+   "justjavac/free-programming-books-zh_CN",
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "garrytan/gstack",
    "excalidraw/excalidraw",
-   "Llesue/filehub",
-   "airbnb/javascript",
-   "ant-design/ant-design",
-   "n8n-io/n8n",
-   "langflow-ai/langflow",
-   "golang/go",
+   "google-gemini/gemini-cli",
+   "react/react",
    "godotengine/godot",
-   "electron/electron",
-   "anomalyco/opencode",
-   "twbs/bootstrap",
-   "op7418/guizang-game-skill",
-   "microsoft/terminal",
-   "tensorflow/tensorflow",
-   "rust-lang/rust",
-   "open-webui/open-webui",
-   "mui/material-ui",
-   "flutter/flutter",
-   "oven-sh/bun",
-   "erkamyaman/unslop-anything",
-   "MuLiuSaMa/MeowCode",
-   "supabase/supabase",
-   "langgenius/dify",
+   "morluto/rea",
+   "freeCodeCamp/freeCodeCamp",
+   "langchain-ai/langchain",
    "stablyai/orca",
-   "axios/axios",
-   "react/react-native",
-   "openai/codex",
-   "vercel/next.js",
-   "microsoft/vscode",
-   "Significant-Gravitas/AutoGPT",
+   "d3/d3",
+   "996icu/996.ICU",
+   "odysseus-dev/odysseus",
+   "tensorflow/tensorflow",
+   "ngocanhnckh/renderlint",
+   "yt-dlp/yt-dlp",
+   "tt-a1i/archify",
+   "erkamyaman/unslop-anything",
+   "microsoft/markitdown",
+   "immich-app/immich",
+   "microsoft/PowerToys",
+   "Stirling-Tools/Stirling-PDF",
+   "open-webui/open-webui",
+   "anomalyco/opencode",
+   "nvbn/thefuck",
    "nodejs/node",
+   "supabase/supabase",
+   "puppeteer/puppeteer",
+   "Llesue/filehub",
+   "getify/You-Dont-Know-JS",
+   "rust-lang/rust",
+   "airbnb/javascript",
+   "axios/axios",
+   "twbs/bootstrap",
+   "golang/go",
+   "microsoft/terminal",
+   "microsoft/vscode",
+   "oven-sh/bun",
+   "op7418/guizang-game-skill",
+   "ggml-org/llama.cpp",
+   "vercel/next.js",
+   "iptv-org/iptv",
+   "electron/electron",
    "denoland/deno",
+   "mui/material-ui",
+   "ant-design/ant-design",
+   "kuraeow/ultratears",
+   "MuLiuSaMa/MeowCode",
+   "n8n-io/n8n",
+   "huggingface/transformers",
+   "flutter/flutter",
+   "openai/codex",
+   "react/react-native",
+   "langgenius/dify",
+   "kubernetes/kubernetes",
+   "langflow-ai/langflow",
    "zed-industries/zed",
-   "CrommaAI/crommacode",
-   "SlopDotCash/vibestack",
-   "react/create-react-app",
-   "pytorch/pytorch",
-   "mhfed/vn-law-check",
-   "NousResearch/hermes-agent",
+   "Significant-Gravitas/AutoGPT",
    "vllm-project/vllm",
-   "AlienTechSoftware/notecraft",
-   "tammo1007/freedesignmd-library",
+   "CrommaAI/crommacode",
+   "react/create-react-app",
    "microsoft/TypeScript",
+   "mhfed/vn-law-check",
+   "AlienTechSoftware/notecraft",
+   "SlopDotCash/vibestack",
+   "NousResearch/hermes-agent",
+   "anomalyco/rune",
+   "tammo1007/freedesignmd-library",
    "guuguo/remodeck",
    "chmess/fm1-keyboard-academy",
-   "kubernetes/kubernetes",
    "777aeterna/heurisma",
    "AlteredParadox/pmss-fleet-manager",
    "openclaw/openclaw",
+   "pytorch/pytorch",
    "AbdulrahmanMasoud/comprende",
    "simone20a/Nook",
    "wonseokjung/blender-mcp-vibecoding",
@@ -6086,10 +6057,8 @@
    "CptPakundo/MPRP",
    "RikoDEV/unoMail",
    "AurimasNav/vseerr",
-   "YujunZeng-Lulu/real-time-magic-portrait",
    "Manel-Romero/miUPV",
    "dungnh999/xomcoding-tools",
-   "LocShadowVN/kestrel-browser",
    "zeankundev/Chiffon",
    "UlrikHjort/derive-paris",
    "KTibow/redac---n",
@@ -6101,7 +6070,9 @@
    "samirmartins/vibelight-tizen-webrtc",
    "AlanDarfin/DarfinOS",
    "cryals/Oxidium",
-   "PlasmaNucleus/Hael9"
+   "PlasmaNucleus/Hael9",
+   "xKrisSx/claude-aurora",
+   "z6sGD/ScriptCraft"
   ],
   "alltime": [
    "morluto/rea",
@@ -6137,8 +6108,8 @@
    "AUTOMATIC1111/stable-diffusion-webui",
    "clash-verge-rev/clash-verge-rev",
    "langgenius/dify",
-   "open-webui/open-webui",
    "stablyai/orca",
+   "open-webui/open-webui",
    "nextlevelbuilder/ui-ux-pro-max-skill",
    "farion1231/cc-switch",
    "Graphify-Labs/graphify",
@@ -6147,8 +6118,8 @@
    "github/spec-kit",
    "langchain-ai/langchain",
    "Comfy-Org/ComfyUI",
-   "airbnb/javascript",
    "harry0703/MoneyPrinterTurbo",
+   "airbnb/javascript",
    "iptv-org/iptv",
    "vercel/next.js",
    "garrytan/gstack",
@@ -6166,16 +6137,15 @@
    "earendil-works/pi",
    "TauricResearch/TradingAgents",
    "electron/electron",
-   "debpalash/VoiceStudio",
    "nodejs/node",
-   "addyosmani/agent-skills",
    "pbakaus/impeccable",
+   "addyosmani/agent-skills",
    "browser-use/browser-use",
    "rust-lang/rust",
    "2dust/v2rayN",
    "thedotmack/claude-mem",
-   "godotengine/godot",
    "sherlock-project/sherlock",
+   "godotengine/godot",
    "immich-app/immich",
    "mrdoob/three.js",
    "paperclipai/paperclip",
@@ -6197,8 +6167,8 @@
    "pytorch/pytorch",
    "microsoft/terminal",
    "fastapi/fastapi",
-   "Anduin2017/HowToCook",
    "tt-a1i/archify",
+   "Anduin2017/HowToCook",
    "neovim/neovim",
    "react/create-react-app",
    "localsend/localsend",
@@ -6223,6 +6193,7 @@
    "odysseus-dev/odysseus",
    "puppeteer/puppeteer",
    "Egonex-AI/Understand-Anything",
+   "Ebony-Vinyl/dsh-our-free-model",
    "louislam/uptime-kuma",
    "Gathin23/cleanyourtv",
    "storytold/craft-anything",
@@ -6233,13 +6204,13 @@
    "heydamir/unslop",
    "deepseek-ai/dsh-superagent-prototype",
    "anefzaoui/misterdownloadmanager",
+   "anomalyco/rune",
    "haydenschmitty/floorplan",
    "nexu-io/opengame",
    "erkamyaman/unslop-anything",
-   "qianyiai/KuroCat",
    "EricJujianZou/rederive",
    "jazzenchen/agent-hud-open",
-   "NebuSec/ArtexPot",
+   "kuraeow/ultratears",
    "ngocanhnckh/renderlint",
    "scrolltide/ai-studio-skill",
    "op7418/guizang-game-skill",
@@ -6268,13 +6239,11 @@
    "Teabie666/vilausity-claude-code-gui-shell",
    "CptPakundo/MPRP",
    "AurimasNav/vseerr",
-   "YujunZeng-Lulu/real-time-magic-portrait",
    "Manel-Romero/miUPV",
    "dungnh999/xomcoding-tools",
    "UlrikHjort/derive-paris",
    "iamthecrave/Moho-Flipbook",
    "InfernoClear77320/AI-Tools",
-   "LocShadowVN/kestrel-browser",
    "zeankundev/Chiffon",
    "KTibow/redac---n",
    "HBlanqueto/barrierkit",
@@ -6283,7 +6252,9 @@
    "samirmartins/vibelight-tizen-webrtc",
    "AlanDarfin/DarfinOS",
    "cryals/Oxidium",
-   "PlasmaNucleus/Hael9"
+   "PlasmaNucleus/Hael9",
+   "xKrisSx/claude-aurora",
+   "z6sGD/ScriptCraft"
   ],
   "fresh": [
    "Gathin23/cleanyourtv",
@@ -6295,13 +6266,13 @@
    "heydamir/unslop",
    "deepseek-ai/dsh-superagent-prototype",
    "anefzaoui/misterdownloadmanager",
+   "anomalyco/rune",
    "haydenschmitty/floorplan",
    "nexu-io/opengame",
    "erkamyaman/unslop-anything",
-   "qianyiai/KuroCat",
    "EricJujianZou/rederive",
    "jazzenchen/agent-hud-open",
-   "NebuSec/ArtexPot",
+   "kuraeow/ultratears",
    "ngocanhnckh/renderlint",
    "scrolltide/ai-studio-skill",
    "op7418/guizang-game-skill",
@@ -6330,10 +6301,8 @@
    "CptPakundo/MPRP",
    "RikoDEV/unoMail",
    "AurimasNav/vseerr",
-   "YujunZeng-Lulu/real-time-magic-portrait",
    "Manel-Romero/miUPV",
    "dungnh999/xomcoding-tools",
-   "LocShadowVN/kestrel-browser",
    "zeankundev/Chiffon",
    "UlrikHjort/derive-paris",
    "KTibow/redac---n",
@@ -6345,7 +6314,9 @@
    "samirmartins/vibelight-tizen-webrtc",
    "AlanDarfin/DarfinOS",
    "cryals/Oxidium",
-   "PlasmaNucleus/Hael9"
+   "PlasmaNucleus/Hael9",
+   "xKrisSx/claude-aurora",
+   "z6sGD/ScriptCraft"
   ]
  }
 }
