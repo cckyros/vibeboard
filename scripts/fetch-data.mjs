@@ -29,8 +29,10 @@ const vlimArg = args.includes("--velocity-limit")
   ? parseInt(args[args.indexOf("--velocity-limit") + 1], 10)
   : NaN;
 // velocity 每 repo ≥1 次 API 调用——只给 star 头部做（trending 反正只在这层出）
-const VELOCITY_LIMIT = Number.isFinite(vlimArg) && vlimArg > 0 ? vlimArg : 250;
+const VELOCITY_LIMIT = Number.isFinite(vlimArg) && vlimArg > 0 ? vlimArg : 900;
+const CORE_RESERVE = 30;
 const WITH_VELOCITY = !args.includes("--no-velocity");
+let coreRemaining = Infinity;
 const PER_PAGE = 100;
 
 function token() {
@@ -50,6 +52,8 @@ const headers = {
 
 async function gh(url) {
   const res = await fetch(url, { headers });
+  const remaining = res.headers.get("x-ratelimit-remaining");
+  if (res.headers.get("x-ratelimit-resource") === "core" && remaining !== null) coreRemaining = +remaining;
   if (!res.ok) {
     const body = await res.text();
     throw new Error(`GitHub ${res.status} ${url}: ${body.slice(0, 200)}`);
@@ -117,7 +121,7 @@ async function main() {
   const normalized = [];
   for (const [i, r] of top.entries()) {
     let stars7d = null;
-    if (WITH_VELOCITY && i < VELOCITY_LIMIT) {
+    if (WITH_VELOCITY && i < VELOCITY_LIMIT && coreRemaining > CORE_RESERVE) {
       try {
         const events = await recentEvents(r);
         stars7d = starsLast7d(events);
@@ -129,6 +133,7 @@ async function main() {
     normalized.push(normalizeRepo(r, { stars7d }));
   }
 
+  console.log(`velocity: ${normalized.filter((r) => r.stars7d !== null).length} repos, core remaining ${coreRemaining}`);
   const now = new Date();
   const boards = buildBoards(normalized, now);
   const meta = {
