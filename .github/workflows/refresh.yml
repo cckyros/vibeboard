@@ -23,7 +23,7 @@ jobs:
       - name: fetch live data
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/fetch-data.mjs --limit 120
+        run: node scripts/fetch-data.mjs
       - name: sanity check data
         run: |
           node -e "const d=require('./public/data/repos.json');if(!d.meta||d.meta.repoCount<1){console.error('repos.json looks empty — refusing to commit');process.exit(1)}"

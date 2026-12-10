@@ -29,7 +29,7 @@ const vlimArg = args.includes("--velocity-limit")
   ? parseInt(args[args.indexOf("--velocity-limit") + 1], 10)
   : NaN;
 // velocity 每 repo ≥1 次 API 调用——只给 star 头部做（trending 反正只在这层出）
-const VELOCITY_LIMIT = Number.isFinite(vlimArg) && vlimArg > 0 ? vlimArg : 1600;
+const VELOCITY_LIMIT = Number.isFinite(vlimArg) && vlimArg > 0 ? vlimArg : 250;
 const WITH_VELOCITY = !args.includes("--no-velocity");
 const PER_PAGE = 100;
 
