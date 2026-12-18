@@ -59,3 +59,29 @@ node --test test/pipeline.test.mjs   # unit tests: filters, dedupe, scoring, boa
 ## License
 
 MIT (site code). Repository data © respective owners, via the GitHub REST API under its terms of use.
+
+### Preview: rank from public star events first
+
+[View the fixed snapshot comparison](https://cckyros.github.io/vibeboard/archive-preview.html).
+This opt-in command does not replace the leaderboard or the scheduled refresh.
+Run it from the repository root with Node 24 and, for the GitHub metadata
+quota, a read-only GitHub token supplied in the environment:
+
+```sh
+npm run preview:trending -- --end 2026-12-18T02:00:00Z --top 100
+```
+
+The command reads 168 UTC hours of [GH Archive](https://www.gharchive.org/)
+data, plus two subsequent archive files to catch late arrivals. It counts
+unique public `WatchEvent` add actions within exactly that 168-hour window,
+by numeric repository ID. It then checks repository metadata in that order,
+applies the existing shipped-product filter, and reports the old estimate
+alongside the new counts. Missing or unreadable archive files and REST
+errors other than 404 stop the preview. The default end is four hours behind
+the current UTC hour to leave time for the late-arrival files to publish.
+Star removal is not subtracted. GH Archive is a public activity sample, not
+a guarantee that every star was observed.
+
+A cold run reads 170 compressed files. Pass `--cache <dir>` to reuse local
+`YYYY-MM-DD-H.json.gz` files and `--output <new file>` to choose the output.
+The command never overwrites an existing file or updates `public/data/repos.json`.
